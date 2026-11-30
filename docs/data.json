@@ -1,18 +1,215 @@
 {
- "generated_at": "2026-11-29T13:27:15+00:00",
+ "generated_at": "2026-11-30T15:31:39+00:00",
  "window": {
   "from": "2026-07-22",
-  "to": "2026-11-27"
+  "to": "2026-11-30"
  },
  "stats": {
-  "total": 337,
+  "total": 341,
   "vysoka": 109,
-  "stredni": 132,
-  "nizka": 96,
-  "new_7d": 16,
-  "cases": 291
+  "stredni": 135,
+  "nizka": 97,
+  "new_7d": 20,
+  "cases": 294
  },
  "opportunities": [
+  {
+   "doc_id": "71627691",
+   "spisova_znacka": "KSCB 26 INS 13407/2026",
+   "soud": "Krajského soudu v Českých Budějovicích",
+   "dluznik_jmeno": "ZD Záboří s.r.o.",
+   "ico": "17571201",
+   "sidlo": "Lažánky, Lažánky 37, PSČ 388 01",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-11-30",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "4 Skladové zásoby dlužníka na skladě a v prodejnách",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "AS ZIZLAVSKY, v.o.s.",
+    "email": null,
+    "telefon": null,
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správce podal návrh na zpeněžení majetkové podstaty mimo dražbu (dlužník: ZD Záboří s.r.o.): movitý majetek (1 položka). Klasifikováno heuristicky – ověřit v dokumentu.",
+   "soupis": {
+    "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71569896",
+    "datum": "2026-11-24",
+    "popis": "Soupis majetkové podstaty"
+   },
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-11-30",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71627691",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_334",
+     "datum": "2026-11-24",
+     "popis": "Soupis majetkové podstaty",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71569896",
+     "kategorie": "soupis"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71627691",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=55AE1E7D19EB090FE06333F21FAC26D5&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=17571201&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "heuristic",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "doc_id": "71628877",
+   "spisova_znacka": "MSPH 93 INS 12656/2026",
+   "soud": "Městského soudu v Praze",
+   "dluznik_jmeno": "BOHEMIA BALÓN s.r.o.",
+   "ico": "27209393",
+   "sidlo": "Praha, Podnikatelská 552, PSČ 190 11",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-11-30",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Osobní/užitkové vozidlo Volkswagen Transporter, RZ 1AK H633, rok výroby 2011, verze long, VIN WV2ZZZ7HZCH003273, pohon 4x4, zdvihový objem 1968 cm3, výkon 103 kW, 8 míst k sezení, najeto 360 000 km (majetek poř. č. 5)",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Kancelář správců v.o.s. (ohlášený společník Ing. Tomáš Kučera)",
+    "email": "info@kancelarspravcu.com",
+    "telefon": "+420 537 001 535",
+    "datova_schranka": "f3f55tq"
+   },
+   "shrnuti": "Jedná se o sdělení insolvenčního správce soudu, které doplňuje přílohy (fotografii a součinnost z registru vozidel) k majetku pod poř. č. 5 – vozidlo Volkswagen Transporter. Text neobsahuje žádný návrh na zpeněžení mimo dražbu ani navrhovanou kupní cenu či kupujícího.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-11-30",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71628877",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_347",
+     "datum": "2026-11-23",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71562438",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71628877",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=561BEBF1FB49E74FE06333F21FAC144F&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=27209393&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "doc_id": "71633388",
+   "spisova_znacka": "KSUL 92 INS 11818/2026",
+   "soud": "Krajského soudu v Ústí nad Labem",
+   "dluznik_jmeno": "VHS technology a.s.",
+   "ico": "27347753",
+   "sidlo": "Praha 1 -Staré Město, Rybná 716/24, PSČ 110 00",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-11-30",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Soubor stavebního/instalatérského materiálu a tvarovek pro potrubní rozvody (trubky, kolena, odbočky, skruže, šachty, hydranty, šrouby, matice apod.) - zásoby dlužníka VHS technology a.s., jednotlivé položky v množství desítek až stovek kusů",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": null,
+    "email": "hospodarova@endors.cz",
+    "telefon": "+420 736 676 887",
+    "datova_schranka": null
+   },
+   "shrnuti": "Dokument je ve skutečnosti jen výpis ze soupisu majetkové podstaty (strukturovaná tabulka movitého majetku - zásoby stavebního/potrubního materiálu), nikoli úplný text návrhu na zpeněžení mimo dražbu; konkrétní navrhované kupní ceny ani jména kupujících pro jednotlivé položky nejsou v dostupném textu uvedeny.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-11-30",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71633388",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71633388",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=54D4DDF0A63B0238E06333F21FAC13BD&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=27347753&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "doc_id": "71635649",
+   "spisova_znacka": "MSPH 89 INS 6480/2023",
+   "soud": "Městského soudu v Praze",
+   "dluznik_jmeno": "JUDr. Luboš Žirovnický",
+   "ico": null,
+   "sidlo": "Praha 7, Milady Horákové 851/84, PSČ 170 00",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-11-30",
+   "priorita": "nizka",
+   "assets": [
+    {
+     "typ": "nehmotny",
+     "popis": "I. Předmět zprávy Insolvenční správce předkládá podle § 36 insolvenčního zákona (dále jen „IZ“) a v návaznosti na výrok XI. usnesení č. j. MSPH 89 INS 6480/2023-B-11 mimořádnou zprávu k vymáhání a zpeněžení pohledávek…",
+     "navrhovana_cena": "2000000 CZK",
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Ing. Petr Kočárek",
+    "email": "p.kocarek@email.cz",
+    "telefon": "724 953 590",
+    "datova_schranka": "8jnx3kn"
+   },
+   "shrnuti": "Insolvenční správce podal návrh na zpeněžení majetkové podstaty mimo dražbu (dlužník: JUDr. Luboš Žirovnický): nehmotný majetek (1 položka). Navrhovaná cena 2000000 CZK. Podrobnosti jsou v soupisu majetkové podstaty. Klasifikováno heuristicky – ověřit v dokumentu.",
+   "soupis": {
+    "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=68882580",
+    "datum": "2026-05-22",
+    "popis": "Soupis majetkové podstaty"
+   },
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-11-30",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71635649",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_334",
+     "datum": "2026-05-22",
+     "popis": "Soupis majetkové podstaty",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=68882580",
+     "kategorie": "soupis"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71635649",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=F9D2143249D8BBD1E05333F21FAC84F9&actSheet=B&pageB=all",
+   "or_url": null,
+   "text_source": "pdftotext",
+   "classified_by": "heuristic",
+   "first_seen": "2026-11-30"
+  },
   {
    "doc_id": "71620644",
    "spisova_znacka": "KSPH 71 INS 11483/2026",
@@ -46,6 +243,13 @@
      "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71620644",
      "kategorie": "navrh"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2026-11-30",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71629800",
+     "kategorie": "prodej"
     }
    ],
    "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71620644",
@@ -766,6 +970,13 @@
    "dokumenty": [
     {
      "kod": "I_347",
+     "datum": "2026-11-30",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71628877",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_347",
      "datum": "2026-11-23",
      "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71562438",
@@ -1097,6 +1308,13 @@
      "popis": "Soupis majetkové podstaty",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70656724",
      "kategorie": "soupis"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2026-11-30",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71625911",
+     "kategorie": "prodej"
     }
    ],
    "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71546025",
