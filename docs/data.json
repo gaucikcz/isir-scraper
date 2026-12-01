@@ -1,18 +1,310 @@
 {
- "generated_at": "2026-11-30T15:31:39+00:00",
+ "generated_at": "2026-12-01T22:42:07+00:00",
  "window": {
   "from": "2026-07-22",
-  "to": "2026-11-30"
+  "to": "2026-12-01"
  },
  "stats": {
-  "total": 341,
+  "total": 346,
   "vysoka": 109,
-  "stredni": 135,
-  "nizka": 97,
-  "new_7d": 20,
-  "cases": 294
+  "stredni": 138,
+  "nizka": 99,
+  "new_7d": 21,
+  "cases": 298
  },
  "opportunities": [
+  {
+   "doc_id": "71643131",
+   "spisova_znacka": "KSPL 54 INS 5801/2026",
+   "soud": "Krajského soudu v Plzni",
+   "dluznik_jmeno": "PDM Kovo s.r.o.",
+   "ico": "23337982",
+   "sidlo": "Domažlice, Npor. O. Bartoška 6, PSČ 344 01, Okres Domažlice",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-12-01",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Drobný majetek – položka č. 1 soupisu: kompresor, filtr stlačeného vzduchu, svářečské kukly (2 ks), kombinované kleště (3 ks), vrtačky (2 ks), prodlužovací kabely (5 ks) a svařovací zdroj Kuhtreiber KIT 3000",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "AS ZIZLAVSKÝ, v.o.s.",
+    "email": null,
+    "telefon": null,
+    "datova_schranka": "rZarpz6"
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas s prodejem drobného movitého majetku (kompresor, svářečské kukly, kleště, vrtačky, kabely, svařovací zdroj) mimo dražbu formou veřejné inzerce; konkrétní kupní cena ani kupující nejsou v návrhu uvedeny.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-01",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71643131",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71643131",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=4CE197B56D8127B3E06333F21FAC7208&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=23337982&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "ocr",
+   "classified_by": "llm",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "doc_id": "71638642",
+   "spisova_znacka": "KSPH 61 INS 15741/2025",
+   "soud": "Krajského soudu v Praze",
+   "dluznik_jmeno": "Pavel Čermák",
+   "ico": "61074195",
+   "sidlo": "Nové Strašecí, Pod Větrákem 926, PSČ 271 01, Okres Rakovník",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-01",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Vyšívací stroj značky Barudan BEDTHE-ZQ-001, jednohlavňový, pořízený v roce 2007",
+     "navrhovana_cena": null,
+     "kupujici": null
+    },
+    {
+     "typ": "movity",
+     "popis": "Textil a materiál: 51 ks triček B&C Exact 190, 10 ks kulichů MB7500, 12 kónů nití Madeira, 21 kónů nití Kingstar (14 ks návin 5.000 m, 7 ks návin 2.000 m), 19 kónů nití Kingstar načatých, 11 ks sportovních vaků W110",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "LEGAL INS v.o.s., JUDr. David Kočí",
+    "email": null,
+    "telefon": null,
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas s prodejem mimo dražbu vyšívacího stroje Barudan a souvisejícího textilního materiálu a nití; konkrétní kupní cena ani kupující nejsou v textu uvedeni, pouze zmínka o vážném zájemci.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-01",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71638642",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71638642",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=3C6079951B185AFAE06333F21FACA11D&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=61074195&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "doc_id": "71641913",
+   "spisova_znacka": "KSBR 30 INS 4632/2025",
+   "soud": "Krajského soudu v Brně",
+   "dluznik_jmeno": "Židel P.A.E, s.r.o.",
+   "ico": "29380316",
+   "sidlo": "Brno, Škrobárenská 483/6, PSČ 617 00",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-12-01",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Skladové zásoby lůžkovin (matrace, postele, lůžkoviny) – položka č. 15 soupisu, původně sklad Průmyslová 1502, 691 23 Pohořelice, nyní Hustopeče; nezajištěné zásoby dle inventurního soupisu",
+     "navrhovana_cena": null,
+     "kupujici": null
+    },
+    {
+     "typ": "movity",
+     "popis": "Skladové zásoby matrací, postelí a lůžkovin – položka č. 16 soupisu, sklad Valtická 1911/31, 692 01 Mikulov; nezajištěné zásoby dle inventurního soupisu",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Ing. Květoslava Brátová, Ph.D. (Brátová a Krejčí, v.o.s.)",
+    "email": "insolvence@inspravce.cz",
+    "telefon": null,
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas se zpeněžením nezajištěných skladových zásob matrací, postelí a lůžkovin (položky č. 15 a 16 soupisu majetkové podstaty) mimo dražbu, za kupní cenu nejméně 40 % pořizovací hodnoty dle účetní evidence dlužníka, splatnou před uzavřením kupní smlouvy.",
+   "soupis": {
+    "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=63721580",
+    "datum": "2025-10-31",
+    "popis": "Soupis majetkové podstaty"
+   },
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-01",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71641913",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_334",
+     "datum": "2025-10-31",
+     "popis": "Soupis majetkové podstaty",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=63721580",
+     "kategorie": "soupis"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2026-10-16",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71186448",
+     "kategorie": "prodej"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2026-06-19",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70154421",
+     "kategorie": "prodej"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2026-06-15",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=69590642",
+     "kategorie": "prodej"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71641913",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=3A0AC674D4681B56E06333F21FACEB1C&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=29380316&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "doc_id": "71651431",
+   "spisova_znacka": "KSOS 34 INS 5444/2022",
+   "soud": "Krajského soudu v Ostravě",
+   "dluznik_jmeno": "Ivetta Sojková",
+   "ico": null,
+   "sidlo": "Karviná, tř. 17. listopadu 2359/23, PSČ 734 01, Okres Karviná",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-01",
+   "priorita": "nizka",
+   "assets": [],
+   "spravce": {
+    "jmeno": "Mgr. Irena Jonáková",
+    "email": null,
+    "telefon": null,
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správce podal návrh na zpeněžení majetkové podstaty mimo dražbu (dlužník: Ivetta Sojková). Konkrétní položky majetku se z textu nepodařilo automaticky rozpoznat. Klasifikováno heuristicky – nutná ruční kontrola dokumentu.",
+   "soupis": {
+    "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70057502",
+    "datum": "2026-07-09",
+    "popis": "Soupis majetkové podstaty"
+   },
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-01",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71651431",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_347",
+     "datum": "2026-11-12",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71464959",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_334",
+     "datum": "2026-07-09",
+     "popis": "Soupis majetkové podstaty",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70057502",
+     "kategorie": "soupis"
+    },
+    {
+     "kod": "I_829",
+     "datum": "2022-04-07",
+     "popis": "Výpis z katastru nemovitostí",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=50621523",
+     "kategorie": "katastr"
+    },
+    {
+     "kod": "I_1054",
+     "datum": "2022-08-05",
+     "popis": "Zpráva insolvenčního správce",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=51843949",
+     "kategorie": "zprava"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71651431",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=D8388032EFF0161CE05333F21FAC9B58&actSheet=B&pageB=all",
+   "or_url": null,
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "doc_id": "71649649",
+   "spisova_znacka": "KSOS 40 INS 3774/2021",
+   "soud": "Krajského soudu v Ostravě",
+   "dluznik_jmeno": "Daniel Vegricht",
+   "ico": "01121243",
+   "sidlo": "Karviná, U Studny 2295, PSČ 734 01",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-01",
+   "priorita": "nizka",
+   "assets": [
+    {
+     "typ": "nehmotny",
+     "popis": "Pohledávka dlužníka ve výši 110 000 Kč s příslušenstvím za Peterem Prchalem dle rozsudku Okresního soudu v Karviné č.j. 20 C 179/2020-46 (položka č. 4 soupisu majetkové podstaty)",
+     "navrhovana_cena": null,
+     "kupujici": null
+    },
+    {
+     "typ": "nehmotny",
+     "popis": "Pohledávka dlužníka ve výši 25 000 Kč s příslušenstvím za Jaroslavem Kotlárem dle rozsudku Krajského soudu v Ostravě č.j. 27 Cm 7/2020-37 (položka č. 5 soupisu majetkové podstaty)",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Brátová a Krejčí, v.o.s. (Ing. Květoslava Brátová, Ph.D., Ing. Václav Krejčí, Mgr. Jiří Kuklík)",
+    "email": "insolvence@inspravce.cz",
+    "telefon": "601 330 871",
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správce navrhuje zpeněžit mimo dražbu dvě pohledávky dlužníka (za Peterem Prchalem ve výši 110 000 Kč a za Jaroslavem Kotlárem ve výši 25 000 Kč) formou postoupení zájemci s nejvyšší nabídnutou úplatou; konkrétní kupní cena ani kupující zatím nejsou určeny.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-01",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71649649",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_829",
+     "datum": "2021-03-25",
+     "popis": "Výpis z katastru nemovitostí",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=46518030",
+     "kategorie": "katastr"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71649649",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=B60DDDE8271958F2E05333F21FAC82F0&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=01121243&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-01"
+  },
   {
    "doc_id": "71627691",
    "spisova_znacka": "KSCB 26 INS 13407/2026",
@@ -2847,6 +3139,13 @@
     "popis": "Soupis majetkové podstaty"
    },
    "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-01",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71651431",
+     "kategorie": "navrh"
+    },
     {
      "kod": "I_347",
      "datum": "2026-11-12",
