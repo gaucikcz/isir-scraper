@@ -1,18 +1,183 @@
 {
- "generated_at": "2026-12-03T03:53:18+00:00",
+ "generated_at": "2026-12-04T05:16:42+00:00",
  "window": {
   "from": "2026-07-22",
-  "to": "2026-12-02"
+  "to": "2026-12-03"
  },
  "stats": {
-  "total": 351,
+  "total": 354,
   "vysoka": 110,
-  "stredni": 141,
-  "nizka": 100,
+  "stredni": 142,
+  "nizka": 102,
   "new_7d": 20,
-  "cases": 302
+  "cases": 305
  },
  "opportunities": [
+  {
+   "doc_id": "71680284",
+   "spisova_znacka": "KSPH 84 INS 2852/2025",
+   "soud": "Krajského soudu v Praze",
+   "dluznik_jmeno": "Lukáš Zajac",
+   "ico": "08162255",
+   "sidlo": "Močovice, Močovice 9, PSČ 286 01, Okres Kutná Hora",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-03",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Osobní automobil zn. Volkswagen Touran RV, poškozený (pojistná událost), prodej mimo dražbu panu Jiřímu Horskému",
+     "navrhovana_cena": "182000 CZK",
+     "kupujici": "Jiří Horský"
+    }
+   ],
+   "spravce": {
+    "jmeno": "Ing. Oldřich Valta",
+    "email": "valta@seznam.cz",
+    "telefon": null,
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas s prodejem mimo dražbu vozidla Volkswagen Touran, které bylo po původní dohodnuté ceně poškozeno pojistnou událostí, za nově sjednanou cenu konkrétnímu zájemci Jiřímu Horskému.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-03",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71680284",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71680284",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=2E1444E2884AFCCEE06333F21FAC3471&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=08162255&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "doc_id": "71676834",
+   "spisova_znacka": "KSPL 56 INS 18676/2024",
+   "soud": "Krajského soudu v Plzni",
+   "dluznik_jmeno": "Marek Gottfried",
+   "ico": null,
+   "sidlo": "Mariánské Lázně, Chebská 323/4, PSČ 353 01, Okres Cheb",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-03",
+   "priorita": "nizka",
+   "assets": [],
+   "spravce": {
+    "jmeno": null,
+    "email": null,
+    "telefon": null,
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správce podal návrh na zpeněžení majetkové podstaty mimo dražbu (dlužník: Marek Gottfried). Konkrétní položky majetku se z textu nepodařilo automaticky rozpoznat. Klasifikováno heuristicky – nutná ruční kontrola dokumentu.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-03",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71676834",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71676834",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=234F10121AA0EF7EE06333F21FACD164&actSheet=B&pageB=all",
+   "or_url": null,
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "doc_id": "71673155",
+   "spisova_znacka": "KSOS 31 INS 15476/2024",
+   "soud": "Krajského soudu v Ostravě",
+   "dluznik_jmeno": "STROMMY COMPANY s.r.o.",
+   "ico": "01919652",
+   "sidlo": "Andělská Hora, Andělská Hora 143, PSČ 793 31, Okres Bruntál",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-12-03",
+   "priorita": "nizka",
+   "assets": [],
+   "spravce": {
+    "jmeno": null,
+    "email": null,
+    "telefon": null,
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správce podal návrh na zpeněžení majetkové podstaty mimo dražbu (dlužník: STROMMY COMPANY s.r.o.). Konkrétní položky majetku se z textu nepodařilo automaticky rozpoznat. Klasifikováno heuristicky – nutná ruční kontrola dokumentu.",
+   "soupis": {
+    "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=60780238",
+    "datum": "2025-02-03",
+    "popis": "Soupis majetkové podstaty"
+   },
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-03",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71673155",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_347",
+     "datum": "2026-04-13",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=67222863",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_347",
+     "datum": "2025-08-28",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=63091595",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_334",
+     "datum": "2025-02-03",
+     "popis": "Soupis majetkové podstaty",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=60780238",
+     "kategorie": "soupis"
+    },
+    {
+     "kod": "I_334",
+     "datum": "2024-12-20",
+     "popis": "Soupis majetkové podstaty",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=60408106",
+     "kategorie": "soupis"
+    },
+    {
+     "kod": "I_829",
+     "datum": "2024-09-18",
+     "popis": "Výpis z katastru nemovitostí",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=59494692",
+     "kategorie": "katastr"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2025-09-02",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=63074493",
+     "kategorie": "prodej"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2025-02-07",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=60838932",
+     "kategorie": "prodej"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71673155",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=21AE8712C4236704E06333F21FACADE2&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=01919652&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-04"
+  },
   {
    "doc_id": "71660093",
    "spisova_znacka": "KSUL 43 INS 8600/2026",
@@ -494,6 +659,13 @@
      "popis": "Zpráva insolvenčního správce",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=51843949",
      "kategorie": "zprava"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2026-12-03",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71672548",
+     "kategorie": "prodej"
     }
    ],
    "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71651431",
@@ -3433,6 +3605,13 @@
      "popis": "Zpráva insolvenčního správce",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=51843949",
      "kategorie": "zprava"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2026-12-03",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71672548",
+     "kategorie": "prodej"
     }
    ],
    "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71464959",
