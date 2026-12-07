@@ -1,18 +1,349 @@
 {
- "generated_at": "2026-12-06T13:33:20+00:00",
+ "generated_at": "2026-12-07T15:28:21+00:00",
  "window": {
   "from": "2026-07-22",
-  "to": "2026-12-03"
+  "to": "2026-12-07"
  },
  "stats": {
-  "total": 354,
-  "vysoka": 110,
-  "stredni": 142,
+  "total": 361,
+  "vysoka": 113,
+  "stredni": 146,
   "nizka": 102,
-  "new_7d": 17,
-  "cases": 305
+  "new_7d": 24,
+  "cases": 311
  },
  "opportunities": [
+  {
+   "doc_id": "71705966",
+   "spisova_znacka": "KSOS 14 INS 9088/2026",
+   "soud": "Krajského soudu v Ostravě",
+   "dluznik_jmeno": "Renáta Moravcová",
+   "ico": "73280798",
+   "sidlo": "Hlučín, Dr. Ed. Beneše 1061/16, PSČ 748 01, Okres Opava",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-07",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "x zásoby materiálu pro zhotovení dětského oblečení.",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Mgr. Monika Urbanová",
+    "email": "is-urbanova@seznam.cz",
+    "telefon": "724 865 878",
+    "datova_schranka": "ebrqtey"
+   },
+   "shrnuti": "Insolvenční správce podal návrh na zpeněžení majetkové podstaty mimo dražbu (dlužník: Renáta Moravcová): movitý majetek (1 položka). Klasifikováno heuristicky – ověřit v dokumentu.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-07",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71705966",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71705966",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=50A6204D88C1E389E06333F21FAC43C7&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=73280798&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "heuristic",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "doc_id": "71698523",
+   "spisova_znacka": "KSCB 28 INS 8609/2026",
+   "soud": "Krajského soudu v Českých Budějovicích",
+   "dluznik_jmeno": "Pavel Pekař",
+   "ico": "03886573",
+   "sidlo": "Sezimovo Ústí, Průmyslová 1111, PSČ 391 02",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-07",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Osobní automobil Škoda Octavia, VIN: TMBJG7NE4H0029316, registrační značka 9C7 7518, první registrace 29. 9. 2016",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Mgr. Tomáš Zahumenský",
+    "email": "ak@akzahumensky.cz",
+    "telefon": "739 372 881",
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas s prodejem osobního automobilu Škoda Octavia mimo dražbu; cena nebyla v textu uvedena. Prodej bude inzerován na portálech portaldrazeb.cz a dobradrazba.cz po dobu nejméně 30 dnů.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-07",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71698523",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71698523",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=50A6204D863FE389E06333F21FAC43C7&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=03886573&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "doc_id": "71699395",
+   "spisova_znacka": "MSPH 57 INS 23585/2025",
+   "soud": "Městského soudu v Praze",
+   "dluznik_jmeno": "Kristýna Merhautová",
+   "ico": "01151169",
+   "sidlo": "Praha 8, Na Žertvách 879/36, PSČ 180 00, Okres Hlavní město Praha",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-07",
+   "priorita": "vysoka",
+   "assets": [
+    {
+     "typ": "nemovity",
+     "popis": "Do soupisu majetkové podstaty je zapsán spoluvlastnický podíl Dlužnice o velikosti id. 1/2 na jednotce č. 879/30 (byt), vymezené v budově Libeň, č. p. 879, bytový dům, na pozemku parc.č. 3402 (zastavěná plocha a…",
+     "navrhovana_cena": "4300000 CZK",
+     "kupujici": null
+    },
+    {
+     "typ": "nehmotny",
+     "popis": "Podle našich informací by tato kupní cena měla postačovat k úplnému uspokojení všech přezkoumaných pohledávek i pohledávek za majetkovou podstatou, včetně Vaší odměny a hotových výdajů.",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Ing. Milan Vrba",
+    "email": "mmares@lawgic.cz",
+    "telefon": "+420 721 862 543",
+    "datova_schranka": "emnwj8m"
+   },
+   "shrnuti": "Insolvenční správce podal návrh na zpeněžení majetkové podstaty mimo dražbu (dlužník: Kristýna Merhautová): nemovitý majetek, nehmotný majetek (2 položky). Navrhovaná cena 4300000 CZK. Klasifikováno heuristicky – ověřit v dokumentu.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-07",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71699395",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_347",
+     "datum": "2026-11-16",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71495509",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71699395",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=45B841BA4092884DE06333F21FAC4D9D&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=01151169&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "heuristic",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "doc_id": "71704897",
+   "spisova_znacka": "KSHK 35 INS 23374/2025",
+   "soud": "Krajského soudu v Hradci Králové",
+   "dluznik_jmeno": "Jan Uždil",
+   "ico": "05041074",
+   "sidlo": "Nové Město nad Metují, Družební 1516, PSČ 549 01, Okres Náchod",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-07",
+   "priorita": "vysoka",
+   "assets": [
+    {
+     "typ": "nemovity",
+     "popis": "Pozemek parc. č. 78/9 o výměře 1305 m2, zahrada, zemědělský půdní fond, zapsaný na LV 482, k.ú. Šeřeč, obec Provodov-Šonov, okres Náchod",
+     "navrhovana_cena": "850000 CZK",
+     "kupujici": "Mariana Špačková"
+    }
+   ],
+   "spravce": {
+    "jmeno": "Insolvenční servis v.o.s., Ing. Marek Tříska",
+    "email": "podatelna@insolvencni-servis.cz",
+    "telefon": "585 207 340",
+    "datova_schranka": "j2rczb4"
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas s prodejem pozemku parc. č. 78/9 (zahrada, 1305 m2, k.ú. Šeřeč) mimo dražbu zájemkyni Marianě Špačkové za kupní cenu 850 000 Kč.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-07",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71704897",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71704897",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=45A7B8AE992F1DCDE06333F21FAC3B27&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=05041074&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "ocr",
+   "classified_by": "llm",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "doc_id": "71707845",
+   "spisova_znacka": "MSPH 57 INS 21627/2025",
+   "soud": "Městského soudu v Praze",
+   "dluznik_jmeno": "INTEROPTIK LINDA s.r.o.",
+   "ico": "27234843",
+   "sidlo": "Praha 9, Medlovská 163/1, PSČ 198 00, Okres Hlavní město Praha",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-12-07",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Drobný movitý majetek – soubor 1 028 kusů brýlí a brýlových obrub (zásoby zboží z bývalé provozovny dlužníka), položka č. 2 soupisu majetkové podstaty",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "AS ZIZLAVSKY v.o.s.",
+    "email": null,
+    "telefon": null,
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas s prodejem souboru 1 028 kusů brýlí a brýlových obrub mimo dražbu formou veřejné inzerce zájemci s nejvyšší nabídkou; konkrétní kupní cena ani kupující nejsou v návrhu uvedeny, původní evidovaná hodnota 400 012 Kč nepředstavuje tržní ocenění.",
+   "soupis": {
+    "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=65084979",
+    "datum": "2026-02-23",
+    "popis": "Soupis majetkové podstaty - doplnění"
+   },
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-07",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71707845",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_454",
+     "datum": "2026-02-23",
+     "popis": "Soupis majetkové podstaty - doplnění",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=65084979",
+     "kategorie": "soupis"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71707845",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=4388141BBEC7760EE06333F21FACBA1E&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=27234843&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "doc_id": "71703117",
+   "spisova_znacka": "KSOS 37 INS 19036/2025",
+   "soud": "Krajského soudu v Ostravě",
+   "dluznik_jmeno": "Jan Slavík",
+   "ico": null,
+   "sidlo": "Dolní Bečva, Dolní Bečva 340, PSČ 756 55, Okres Vsetín",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-07",
+   "priorita": "vysoka",
+   "assets": [
+    {
+     "typ": "nemovity",
+     "popis": "V rámci řízení vedeného pod sp.zn. KSOS 37 INS 19036/2025 k prodeji spoluvlastnického podílu ve výši 1/300 na nemovitostech v k.ú. Dolní Bečva, vedených u Katastrálního úřadu pro Zlínský kraj, Katastrální pracoviště…",
+     "navrhovana_cena": "101000 CZK",
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Ing. Andrea Davidová",
+    "email": "nawracalova@legalins.cz",
+    "telefon": "+420 773 321 622",
+    "datova_schranka": "npmjjn6"
+   },
+   "shrnuti": "Insolvenční správce podal návrh na zpeněžení majetkové podstaty mimo dražbu (dlužník: Jan Slavík): nemovitý majetek (1 položka). Navrhovaná cena 101000 CZK. Klasifikováno heuristicky – ověřit v dokumentu.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-07",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71703117",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71703117",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=3F0C94E4BA6AE9D0E06333F21FAC62F2&actSheet=B&pageB=all",
+   "or_url": null,
+   "text_source": "pdftotext",
+   "classified_by": "heuristic",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "doc_id": "71705871",
+   "spisova_znacka": "KSOS 14 INS 14021/2025",
+   "soud": "Krajského soudu v Ostravě",
+   "dluznik_jmeno": "JF Rental s.r.o.",
+   "ico": "09984607",
+   "sidlo": "Ostrava, Špálova 413/2, PSČ 70200, Okres Ostrava-město",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-12-07",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Vozidlo bude inzerováno na bezplatných inzertních portálech za minimální prodejní cenu 15 000 Kč. Prodáno bude zájemci, který předloží nejvyšší cenovou nabídku. Tímto insolvenční správce žádá insolvenční soud, který…",
+     "navrhovana_cena": "15000 CZK",
+     "kupujici": null
+    },
+    {
+     "typ": "nehmotny",
+     "popis": "Jedná se o: 1) osobní automobil Škoda Octavia, RZ: 1TN1418, první registrace: 29.09.2006, VIN: TMBGE61Z062210899 2) vozidlo Tatra T815 S3 26 208 6X6.2, TZ: 5T19606, první registrace: 20.08.1987, VIN: TNT815S36HK058045…",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Abilora insolvence, v.o.s.",
+    "email": "info@abilora.cz",
+    "telefon": null,
+    "datova_schranka": "rp36bbc"
+   },
+   "shrnuti": "Insolvenční správce podal návrh na zpeněžení majetkové podstaty mimo dražbu (dlužník: JF Rental s.r.o.): movitý majetek, nehmotný majetek (2 položky). Navrhovaná cena 15000 CZK. Klasifikováno heuristicky – ověřit v dokumentu.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-07",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71705871",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2026-07-27",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70263507",
+     "kategorie": "zprava"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71705871",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=3A2CD9B6B8F5C173E06333F21FAC8548&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=09984607&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "heuristic",
+   "first_seen": "2026-12-07"
+  },
   {
    "doc_id": "71680284",
    "spisova_znacka": "KSPH 84 INS 2852/2025",
@@ -574,6 +905,13 @@
     },
     {
      "kod": "I_535",
+     "datum": "2026-12-07",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71705370",
+     "kategorie": "prodej"
+    },
+    {
+     "kod": "I_535",
      "datum": "2026-10-16",
      "popis": "Usnesení o prodeji mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71186448",
@@ -584,13 +922,6 @@
      "datum": "2026-06-19",
      "popis": "Usnesení o prodeji mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70154421",
-     "kategorie": "prodej"
-    },
-    {
-     "kod": "I_535",
-     "datum": "2026-06-15",
-     "popis": "Usnesení o prodeji mimo dražbu",
-     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=69590642",
      "kategorie": "prodej"
     }
    ],
@@ -3218,6 +3549,13 @@
    "shrnuti": "Insolvenční správce žádá soud o souhlas s prodejem spoluvlastnického podílu 1/2 na bytové jednotce v Praze - Libni mimo dražbu, prodej za nejvyšší nabídku, cena v textu neuvedena.",
    "soupis": null,
    "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-07",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71699395",
+     "kategorie": "navrh"
+    },
     {
      "kod": "I_347",
      "datum": "2026-11-16",
