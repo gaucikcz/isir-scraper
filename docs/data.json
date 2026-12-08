@@ -1,18 +1,381 @@
 {
- "generated_at": "2026-12-07T15:28:21+00:00",
+ "generated_at": "2026-12-08T15:33:10+00:00",
  "window": {
   "from": "2026-07-22",
-  "to": "2026-12-07"
+  "to": "2026-12-08"
  },
  "stats": {
-  "total": 361,
-  "vysoka": 113,
-  "stredni": 146,
-  "nizka": 102,
-  "new_7d": 24,
-  "cases": 311
+  "total": 368,
+  "vysoka": 115,
+  "stredni": 150,
+  "nizka": 103,
+  "new_7d": 27,
+  "cases": 317
  },
  "opportunities": [
+  {
+   "doc_id": "71714267",
+   "spisova_znacka": "KSHK 45 INS 10401/2026",
+   "soud": "Krajského soudu v Hradci Králové",
+   "dluznik_jmeno": "LAKADO s.r.o.",
+   "ico": "14431793",
+   "sidlo": "Hradec Králové - Kukleny, Gogolova 417/4, PSČ 50004, Okres Hradec Králové",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-12-08",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Tahač značky DAF FT XF (RZ 7H00988), nelze nastartovat - poškozená kabeláž",
+     "navrhovana_cena": "91120 CZK bez DPH",
+     "kupujici": "ŠIM s.r.o. (Vojtěch Šimek)"
+    },
+    {
+     "typ": "movity",
+     "popis": "Nákladní návěs (plachtový) značky KÖGEL",
+     "navrhovana_cena": "48620 CZK bez DPH",
+     "kupujici": "ŠIM s.r.o. (Vojtěch Šimek)"
+    },
+    {
+     "typ": "movity",
+     "popis": "Nákladní návěs (plachtový) značky SCHWARZMÜLLER",
+     "navrhovana_cena": "18190 CZK bez DPH",
+     "kupujici": "ŠIM s.r.o. (Vojtěch Šimek)"
+    },
+    {
+     "typ": "movity",
+     "popis": "Nákladní návěs (bez plachty) značky KÖGEL, položka č. 4 soupisu majetkové podstaty, zablokovaná/zarezlá kola",
+     "navrhovana_cena": "12070 CZK bez DPH",
+     "kupujici": "ŠIM s.r.o. (Vojtěch Šimek)"
+    }
+   ],
+   "spravce": {
+    "jmeno": "Mgr. Petr Schiller",
+    "email": "schiller.is@seznam.cz",
+    "telefon": "+420724149490",
+    "datova_schranka": "ucfaeab"
+   },
+   "shrnuti": "Insolvenční správce navrhuje prodej 4 movitých věcí (tahač DAF FT XF a tři nákladní návěsy KÖGEL/SCHWARZMÜLLER) mimo dražbu zájemci ŠIM s.r.o. za celkovou cenu 170.000 Kč plus DPH, rozdělenou mezi jednotlivé položky.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-08",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71714267",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_347",
+     "datum": "2026-10-26",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71282406",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71714267",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=529D3FF9556F8233E06333F21FAC90BE&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=14431793&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "doc_id": "71714685",
+   "spisova_znacka": "KSHK 45 INS 5991/2026",
+   "soud": "Krajského soudu v Hradci Králové",
+   "dluznik_jmeno": "Nábytek Styl spol. s r.o.",
+   "ico": "25965123",
+   "sidlo": "Turnov, Nádražní 1120, PSČ 511 01, Okres Semily",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-12-08",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Elektrická motorka EcoWheel G5 2000 W 72V 40Ah COC, položka č. 3 soupisu majetkové podstaty dlužníka Nábytek Styl spol. s r.o.",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Ing. Mgr. Andrea Balášová, AB – HP insolvenční kancelář, v.o.s.",
+    "email": "andrea.balasova@ab-hp.cz",
+    "telefon": "+420 777188012",
+    "datova_schranka": "d4q6gyq"
+   },
+   "shrnuti": "Insolvenční správce žádá soud a věřitelský orgán o souhlas s prodejem elektrické motorky EcoWheel G5 (2000 W, 72V, 40Ah, COC) mimo dražbu, formou inzerce na portálu www.portaldrazeb.cz nejvyšší nabídce; konkrétní kupní cena ani kupující nejsou v textu uvedeny.",
+   "soupis": {
+    "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70750744",
+    "datum": "2026-09-08",
+    "popis": "Soupis majetkové podstaty"
+   },
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-08",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71714685",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_334",
+     "datum": "2026-09-08",
+     "popis": "Soupis majetkové podstaty",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70750744",
+     "kategorie": "soupis"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71714685",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=4CE1786B33EF27B8E06333F21FACA327&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=25965123&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "doc_id": "71721873",
+   "spisova_znacka": "KSUL 23 INS 1457/2026",
+   "soud": "Krajského soudu v Ústí nad Labem",
+   "dluznik_jmeno": "Marek Ferko",
+   "ico": null,
+   "sidlo": "Děčín, Čsl. Partyzánů 377, PSČ 407 11",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-08",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Osobní automobil Škoda Rapid, rok výroby 2014, najeto cca 181010 km, prodej prostřednictvím serveru www.dobradrazba.cz",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Mgr. Gabriela Švecová, insolvenční správkyně",
+    "email": "gabriela@aknovicky.cz",
+    "telefon": null,
+    "datova_schranka": "yttifce"
+   },
+   "shrnuti": "Insolvenční správkyně žádá soud o souhlas s prodejem osobního automobilu Škoda Rapid z majetkové podstaty mimo dražbu, formou nabídky na serveru www.dobradrazba.cz. Cena v dokumentu není uvedena.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-08",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71721873",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71721873",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=492500880AE79104E06333F21FAC9FA2&actSheet=B&pageB=all",
+   "or_url": null,
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "doc_id": "71712806",
+   "spisova_znacka": "KSPH 83 INS 23117/2025",
+   "soud": "Krajského soudu v Praze",
+   "dluznik_jmeno": "Pavel Linha",
+   "ico": "11820381",
+   "sidlo": "Mělník, Františka Kriegela 2886, PSČ 276 01, Okres Mělník",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-08",
+   "priorita": "vysoka",
+   "assets": [
+    {
+     "typ": "nemovity",
+     "popis": "zpeněžení Insolvenční správce zapsal do soupisu majetkové podstaty ze dne 13. 4. 2026 (dále jen „Soupis“), v části I. Nemovitý majetek pod poř. č. 1, následující nezajištěný nemovitý majetek Dlužníka (dále jen…",
+     "navrhovana_cena": "2765000 CZK",
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Mgr. Jan Tomaier",
+    "email": null,
+    "telefon": null,
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správce podal návrh na zpeněžení majetkové podstaty mimo dražbu (dlužník: Pavel Linha): nemovitý majetek (1 položka). Navrhovaná cena 2765000 CZK. Klasifikováno heuristicky – ověřit v dokumentu.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-08",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71712806",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2026-10-05",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71033045",
+     "kategorie": "zprava"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71712806",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=438F1680E0ABD731E06333F21FACC9DE&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=11820381&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "heuristic",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "doc_id": "71718510",
+   "spisova_znacka": "KSUL 44 INS 16937/2025",
+   "soud": "Krajského soudu v Ústí nad Labem",
+   "dluznik_jmeno": "Jan Petřík",
+   "ico": null,
+   "sidlo": "Žatec, Dukelská 2017, PSČ 438 01",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-08",
+   "priorita": "vysoka",
+   "assets": [
+    {
+     "typ": "nemovity",
+     "popis": "Spoluvlastnický podíl (id. podíl) na nemovité věci evidované na LV, k.ú. Stříbrné Hory, Katastrální úřad pro Moravskoslezský kraj, Katastrální pracoviště Bruntál (podíl č. 1)",
+     "navrhovana_cena": null,
+     "kupujici": null
+    },
+    {
+     "typ": "nemovity",
+     "popis": "Spoluvlastnický podíl (id. podíl) na nemovité věci evidované na LV, k.ú. Stříbrné Hory, Katastrální úřad pro Moravskoslezský kraj, Katastrální pracoviště Bruntál (podíl č. 2)",
+     "navrhovana_cena": null,
+     "kupujici": null
+    },
+    {
+     "typ": "nemovity",
+     "popis": "Spoluvlastnický podíl (id. podíl) na nemovité věci evidované na LV, k.ú. Stříbrné Hory, Katastrální úřad pro Moravskoslezský kraj, Katastrální pracoviště Bruntál (podíl č. 3)",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Ing. Petr Bendl, insolvenční správce",
+    "email": "petrbendl@seznam.cz",
+    "telefon": null,
+    "datova_schranka": "ydxznkw"
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas s prodejem tří spoluvlastnických podílů na nemovitých věcech v k.ú. Stříbrné Hory mimo dražbu, cena ani kupující nejsou v textu uvedeny.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-08",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71718510",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71718510",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=3DFD7B89B02C5FAFE06333F21FAC84ED&actSheet=B&pageB=all",
+   "or_url": null,
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "doc_id": "71722846",
+   "spisova_znacka": "KSPA 56 INS 14656/2025",
+   "soud": "Krajského soudu v Hradci Králové - pobočka v Pardubicích",
+   "dluznik_jmeno": "FORLIVING s.r.o.",
+   "ico": "26006341",
+   "sidlo": "Chrudim, Vestec 2, PSČ 537 01, Okres Chrudim",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-12-08",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Skladové zásoby nábytku, prodejní sortiment (dle přílohy - Seznam skladových zásob), položka č. 12 v soupisu majetkové podstaty FORLIVING s.r.o., zpeněžení jednotlivě nebo v souborech",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Ing. Roman Světlý",
+    "email": "rsvetly@gmail.com",
+    "telefon": "776029986",
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas s prodejem skladových zásob nábytku (prodejní sortiment) mimo dražbu, a to jednotlivě nebo v menších souborech dle zájmu kupujících, neboť se nepodařilo prodat celý soubor najednou; konkrétní kupní cena ani kupující zatím nejsou určeni.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-08",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71722846",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2026-11-03",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71354244",
+     "kategorie": "zprava"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71722846",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=3AFA801E65E64421E06333F21FAC1838&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=26006341&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "doc_id": "71712268",
+   "spisova_znacka": "KSUL 91 INS 13376/2024",
+   "soud": "Krajského soudu v Ústí nad Labem",
+   "dluznik_jmeno": "Radek Kaleja",
+   "ico": "19469993",
+   "sidlo": "Ústí nad Labem, Seifertova 446, PSČ 403 31",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-12-08",
+   "priorita": "nizka",
+   "assets": [
+    {
+     "typ": "nehmotny",
+     "popis": "Družstevní podíl ve Stavebním bytovém družstvu Rozvoj, IČ 00043796, se sídlem Seifertova 465, 403 21 Ústí nad Labem (členství v družstvu zaniklo zjištěním úpadku)",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "ALF insolvenční v.o.s. - JUDr. Martin Kuře, ohlášený společník",
+    "email": null,
+    "telefon": "tel. uvedeno jen částečně - nečitelné",
+    "datova_schranka": "idyyfk"
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas s prodejem mimo dražbu sepsaného družstevního podílu dlužníka ve Stavebním bytovém družstvu Rozvoj, a to za nejvyšší nabídnutou cenu přes realitní kancelář; konkrétní cena ani kupující zatím nejsou určeni.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-08",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71712268",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2026-02-17",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=65026943",
+     "kategorie": "zprava"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71712268",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=1E98ADB3BC69E7B5E06333F21FACB4C0&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=19469993&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-08"
+  },
   {
    "doc_id": "71705966",
    "spisova_znacka": "KSOS 14 INS 9088/2026",
@@ -6916,6 +7279,13 @@
    "shrnuti": "Insolvenční správce žádá soud o souhlas s prodejem čtyř movitých věcí (tahač DAF FT XF a tři nákladní návěsy) mimo dražbu zájemci ŠIM s.r.o. za celkovou cenu 180 000 Kč plus DPH, rozdělenou dle jednotlivých položek.",
    "soupis": null,
    "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-08",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71714267",
+     "kategorie": "navrh"
+    },
     {
      "kod": "I_347",
      "datum": "2026-10-26",
