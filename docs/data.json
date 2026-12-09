@@ -1,18 +1,460 @@
 {
- "generated_at": "2026-12-08T15:33:10+00:00",
+ "generated_at": "2026-12-09T17:58:31+00:00",
  "window": {
   "from": "2026-07-22",
-  "to": "2026-12-08"
+  "to": "2026-12-09"
  },
  "stats": {
-  "total": 368,
-  "vysoka": 115,
-  "stredni": 150,
+  "total": 376,
+  "vysoka": 118,
+  "stredni": 155,
   "nizka": 103,
-  "new_7d": 27,
-  "cases": 317
+  "new_7d": 30,
+  "cases": 325
  },
  "opportunities": [
+  {
+   "doc_id": "71740317",
+   "spisova_znacka": "KSPH 83 INS 14547/2026",
+   "soud": "Krajského soudu v Praze",
+   "dluznik_jmeno": "Profimotor s.r.o.",
+   "ico": "06988270",
+   "sidlo": "Brandýs nad Labem-Stará Boleslav, Královická 1578, PSČ 250 01, Okres Praha-východ",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-12-09",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Soubor vnitřního vybavení kanceláří (položka č. 2, část II. Movitý majetek dle soupisu majetkové podstaty č. 1 ze dne 04.11.2026)",
+     "navrhovana_cena": null,
+     "kupujici": null
+    },
+    {
+     "typ": "movity",
+     "popis": "Soubor (neprodaných) zásob movitých věcí se specifickým technickým/odborným charakterem (položka č. 3, část II. Movitý majetek dle soupisu majetkové podstaty č. 1 ze dne 04.11.2026)",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "LEGAL INS v.o.s. (JUDr. Karel Miča, ohlášený společník; vyřizuje Ing. Dana Kurzweilová)",
+    "email": "kurzweilova@legalins.cz",
+    "telefon": null,
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas s prodejem mimo dražbu movitého majetku dlužníka Profimotor s.r.o. – souboru vnitřního vybavení kanceláří a souboru zásob movitých věcí se specifickým technickým charakterem; kupní cena není v návrhu konkrétně uvedena, prodej má proběhnout zájemci s nejvyšší nabídkou se splatností celé ceny při podpisu smlouvy.",
+   "soupis": {
+    "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71391294",
+    "datum": "2026-11-05",
+    "popis": "Soupis majetkové podstaty"
+   },
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-09",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71740317",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_334",
+     "datum": "2026-11-05",
+     "popis": "Soupis majetkové podstaty",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71391294",
+     "kategorie": "soupis"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71740317",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=585D3F327B8A888EE06333F21FAC3F3B&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=06988270&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "doc_id": "71737995",
+   "spisova_znacka": "MSPH 55 INS 13512/2026",
+   "soud": "Městského soudu v Praze",
+   "dluznik_jmeno": "KART Holding, a.s.",
+   "ico": "25556061",
+   "sidlo": "Praha 10, Františka Diviše 944, PSČ 104 00",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-12-09",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Movitý majetek dlužníka (výrobní stroje, technika, nábytek, zásoby) sepsaný v soupisu majetkové podstaty pod pol.č. II/poř.č. 1 až 9 na č.l. B-14, umístěný v bývalém výrobním areálu v Holešově",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Mgr. Kateřina Širhalová, LL.M.",
+    "email": null,
+    "telefon": null,
+    "datova_schranka": null
+   },
+   "shrnuti": "Správce žádá soud o souhlas s prodejem movitého majetku dlužníka (výrobní stroje, technika, nábytek, zásoby, pol.č. II/1-9) mimo dražbu zájemci s nejvýhodnější nabídkou; konkrétní cena ani kupující zatím nejsou v dokumentu uvedeni.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-09",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71737995",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71737995",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=56C9F163636DFCD5E06333F21FAC4056&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=25556061&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "doc_id": "71743797",
+   "spisova_znacka": "KSBR 26 INS 9750/2026",
+   "soud": "Krajského soudu v Brně",
+   "dluznik_jmeno": "Alena Hrůzová",
+   "ico": "21685703",
+   "sidlo": "Brno, Táborská 146/113, PSČ 615 00",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-09",
+   "priorita": "vysoka",
+   "assets": [
+    {
+     "typ": "nemovity",
+     "popis": "Spoluvlastnický podíl 1/6 na nemovitostech zapsaných na LV 899: parcela č. 1135/26 (vinice, 6500 m²), parcela č. 1135/27 (vinice, 2560 m²), parcela č. 2716 (orná půda, 1975 m²)",
+     "navrhovana_cena": null,
+     "kupujici": null
+    },
+    {
+     "typ": "nemovity",
+     "popis": "Spoluvlastnický podíl 1/6 na nemovitosti zapsané na LV 104: parcela č. 397, druh pozemku ostatní plocha, výměra 354 m²",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "WZ insolvence, v.o.s. (JUDr. Dagmar Ryšková, pověřený společník)",
+    "email": "info@wzr-insolvence.cz",
+    "telefon": "602 933 494",
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas s prodejem spoluvlastnických podílů (1/6) dlužnice na pozemcích zapsaných na LV 899 a LV 104 mimo dražbu, nabídkou k odkupu ostatním spoluvlastníkům; kupní cena v dokumentu neuvedena.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-09",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71743797",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71743797",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=529D918DC4F8214FE06333F21FACAABE&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=21685703&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "doc_id": "71739170",
+   "spisova_znacka": "KSUL 74 INS 3955/2026",
+   "soud": "Krajského soudu v Ústí nad Labem",
+   "dluznik_jmeno": "Petr Mališ",
+   "ico": "23288680",
+   "sidlo": "Litoměřice, Heydukova 1872/12, PSČ 412 01",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-09",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Sony Playstation 5 slim s mechanikou",
+     "navrhovana_cena": "9000 CZK",
+     "kupujici": null
+    },
+    {
+     "typ": "movity",
+     "popis": "Apple Watch Ultra 2 GPS + CELLULAR 49mm Titan black + black trail loop",
+     "navrhovana_cena": "10000 CZK",
+     "kupujici": null
+    },
+    {
+     "typ": "movity",
+     "popis": "Apple iPhone 15 Pro",
+     "navrhovana_cena": "13000 CZK",
+     "kupujici": null
+    },
+    {
+     "typ": "movity",
+     "popis": "Apple iPhone 14 Pro Max",
+     "navrhovana_cena": "10000 CZK",
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "JUDr. Věra Sedloňová, Ph.D.",
+    "email": "office@aksedlonova.cz",
+    "telefon": "602 330 941",
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správkyně žádá soud o souhlas s prodejem movitých věcí (herní konzole, chytré hodinky a dva telefony) z majetkové podstaty dlužníka Petra Mališe formou přímého prodeje mimo dražbu v celkové navrhované hodnotě 42 000 Kč.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-09",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71739170",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_1036",
+     "datum": "2026-11-19",
+     "popis": "Zpráva pro oddlužení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71531332",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_1036",
+     "datum": "2026-09-07",
+     "popis": "Zpráva pro oddlužení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70740767",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_1036",
+     "datum": "2026-07-14",
+     "popis": "Zpráva pro oddlužení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70116938",
+     "kategorie": "zprava"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71739170",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=4C2E35F839CC912BE06333F21FACBE50&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=23288680&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "doc_id": "71740407",
+   "spisova_znacka": "KSHK 45 INS 23329/2025",
+   "soud": "Krajského soudu v Hradci Králové",
+   "dluznik_jmeno": "Daniel Pozůstal",
+   "ico": null,
+   "sidlo": "Očelice, Očelice 9, PSČ 517 71, Okres Rychnov nad Kněžnou",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-09",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Osobní automobil Opel Insignia, RZ H1E7373, VIN WOLJD6EK5CG126926 (oceněn na 25000 Kč)",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Mgr. Vladimír Tureč",
+    "email": null,
+    "telefon": null,
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správce navrhuje prodej osobního automobilu Opel Insignia mimo dražbu nejvyšší nabídce formou internetové inzerce, bez stanovení konkrétní kupní ceny či kupujícího.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-09",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71740407",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71740407",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=45A79A48065B1DCFE06333F21FACA0C7&actSheet=B&pageB=all",
+   "or_url": null,
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "doc_id": "71742000",
+   "spisova_znacka": "KSUL 89 INS 15398/2025",
+   "soud": "Krajského soudu v Ústí nad Labem",
+   "dluznik_jmeno": "Rostislav Tatár",
+   "ico": null,
+   "sidlo": "Žatec, Písečná 2823, PSČ 438 01",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-09",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Osobní automobil zn. AUDI A6, datum první registrace 1.12.2004 (položka č. 3 majetkové podstaty)",
+     "navrhovana_cena": null,
+     "kupujici": null
+    },
+    {
+     "typ": "movity",
+     "popis": "Osobní automobil zn. PEUGEOT 307, datum první registrace 28.11.2002 (položka č. 4 majetkové podstaty)",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Institut pro řešení úpadku, v.o.s. (Mgr. Ing. Jakub Mašek, ohlášený společník)",
+    "email": "office@ipru.cz",
+    "telefon": "+420 602 710 347",
+    "datova_schranka": "drbvsg5"
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas s prodejem dvou osobních automobilů (AUDI A6 a Peugeot 307) z majetkové podstaty mimo dražbu, kupní cena bude stanovena podle nejvyšší nabídky zájemce.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-09",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71742000",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71742000",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=3ABFFA9EC3E775B4E06333F21FACC158&actSheet=B&pageB=all",
+   "or_url": null,
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "doc_id": "71743880",
+   "spisova_znacka": "KSUL 74 INS 5492/2025",
+   "soud": "Krajského soudu v Ústí nad Labem",
+   "dluznik_jmeno": "Martin Pata",
+   "ico": "19188293",
+   "sidlo": "Chomutov, Karla Buriana 3595, PSČ 430 02",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-09",
+   "priorita": "vysoka",
+   "assets": [
+    {
+     "typ": "nemovity",
+     "popis": "Byt č. 1394/47 cca 49 m² cca 35 000–45 000 Kč/ cca 1 700 000–2 200 000 Kč (vč. podílu na spol. částech a m² pozemku)",
+     "navrhovana_cena": "2121000 CZK",
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": null,
+    "email": "legal@krchnakova.com",
+    "telefon": "+420 773 867 430",
+    "datova_schranka": "wphgsyc"
+   },
+   "shrnuti": "Insolvenční správce podal návrh na zpeněžení majetkové podstaty mimo dražbu (dlužník: Martin Pata): nemovitý majetek (1 položka). Navrhovaná cena 2121000 CZK. Klasifikováno heuristicky – ověřit v dokumentu.",
+   "soupis": {
+    "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=67317007",
+    "datum": "2026-04-15",
+    "popis": "Soupis majetkové podstaty - změna"
+   },
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-09",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71743880",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_538",
+     "datum": "2026-04-15",
+     "popis": "Soupis majetkové podstaty - změna",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=67317007",
+     "kategorie": "soupis"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2026-09-17",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70875436",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2026-03-10",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=65769819",
+     "kategorie": "zprava"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71743880",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=30C04D2A9D2566DAE06333F21FAC9E1C&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=19188293&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "heuristic",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "doc_id": "71736309",
+   "spisova_znacka": "KSBR 31 INS 18956/2023",
+   "soud": "Krajského soudu v Brně",
+   "dluznik_jmeno": "Mojmír Mareček",
+   "ico": "63402963",
+   "sidlo": "Břeclav, náměstí T. G. Masaryka 42/3, PSČ 690 02",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-09",
+   "priorita": "vysoka",
+   "assets": [
+    {
+     "typ": "nemovity",
+     "popis": "Podíl 1/3 na bytové jednotce č. 41/1 - byt v bytovém domě č.p. 41 stojícím na parc. č. 481 (zastavěná plocha a nádvoří), spoluvlastnický podíl o velikosti 800/10545 na společných částech domu a pozemku parc. č. 481, zapsáno na LV č. 4975 a LV č. 4970 pro k.ú. Lednice na Moravě",
+     "navrhovana_cena": null,
+     "kupujici": null
+    },
+    {
+     "typ": "nemovity",
+     "popis": "Podíl 1/3 na pozemku parc. č. 549 - zastavěná plocha a nádvoří, jehož součástí je stavba bez č.p. - garáž, LV č. 11000, k.ú. Lednice na Moravě",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "JUVENTUS insolvenční v.o.s.",
+    "email": "info@juventus-insolvencni.cz",
+    "telefon": "585 203 221, mobil: 725 542 981",
+    "datova_schranka": "yc86sxw"
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas se zpeněžením mimo dražbu dvou nezajištěných nemovitých věcí dlužníka (podíly 1/3 na bytové jednotce a na pozemku s garáží v k.ú. Lednice na Moravě) formou prodeje nejvyšší nabídce přes inzerci na realitních portálech. Konkrétní kupní cena ani kupující nejsou v textu uvedeni.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-09",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71736309",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2025-04-15",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=61556172",
+     "kategorie": "zprava"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71736309",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=0ADFA9A3DD280A52E06333F21FACB0D4&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=63402963&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-09"
+  },
   {
    "doc_id": "71714267",
    "spisova_znacka": "KSHK 45 INS 10401/2026",
@@ -451,6 +893,13 @@
      "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71698523",
      "kategorie": "navrh"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2026-12-09",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71746680",
+     "kategorie": "prodej"
     }
    ],
    "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71698523",
@@ -643,6 +1092,13 @@
      "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71703117",
      "kategorie": "navrh"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2026-12-09",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71737743",
+     "kategorie": "prodej"
     }
    ],
    "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71703117",
@@ -1206,6 +1662,13 @@
      "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71638642",
      "kategorie": "navrh"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2026-12-09",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71743163",
+     "kategorie": "prodej"
     }
    ],
    "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71638642",
