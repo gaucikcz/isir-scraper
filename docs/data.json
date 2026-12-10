@@ -1,18 +1,296 @@
 {
- "generated_at": "2026-12-09T17:58:31+00:00",
+ "generated_at": "2026-12-10T19:45:49+00:00",
  "window": {
   "from": "2026-07-22",
-  "to": "2026-12-09"
+  "to": "2026-12-10"
  },
  "stats": {
-  "total": 376,
+  "total": 380,
   "vysoka": 118,
-  "stredni": 155,
-  "nizka": 103,
-  "new_7d": 30,
-  "cases": 325
+  "stredni": 158,
+  "nizka": 104,
+  "new_7d": 34,
+  "cases": 328
  },
  "opportunities": [
+  {
+   "doc_id": "71758023",
+   "spisova_znacka": "KSPA 56 INS 5955/2026",
+   "soud": "Krajského soudu v Hradci Králové - pobočka v Pardubicích",
+   "dluznik_jmeno": "Michal Doležal",
+   "ico": "74893416",
+   "sidlo": "Vysoké Mýto, Hradecká 222, PSČ 566 01, Okres Ústí nad Orlicí",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-10",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Vozidlo CITROËN Jumper, první registrace v ČR 08.11.2021",
+     "navrhovana_cena": null,
+     "kupujici": null
+    },
+    {
+     "typ": "movity",
+     "popis": "Vozidlo CITROËN Berlingo, první registrace v ČR 03.11.2008",
+     "navrhovana_cena": null,
+     "kupujici": null
+    },
+    {
+     "typ": "movity",
+     "popis": "Vysokozdvižný vozík LINDE H20D-03, rok výroby 2003",
+     "navrhovana_cena": null,
+     "kupujici": null
+    },
+    {
+     "typ": "movity",
+     "popis": "Paletové regály",
+     "navrhovana_cena": null,
+     "kupujici": null
+    },
+    {
+     "typ": "movity",
+     "popis": "Skladové zásoby dle přiložené inventury/soupisu (nábytek - postele, rošty, matrace, noční stolky, komody apod.)",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Mgr. David Gregor, G&V Administrators v.o.s.",
+    "email": "info@gavadministrators.com",
+    "telefon": "721 071 979",
+    "datova_schranka": "f8x2hvk"
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas s přímým prodejem mimo dražbu nezajištěného movitého majetku dlužníka (dvě vozidla CITROËN, vysokozdvižný vozík LINDE, paletové regály a skladové zásoby nábytku dle inventury) nejvýhodnější nabídce. Konkrétní kupní ceny ani kupující nejsou v textu uvedeny.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-10",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71758023",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71758023",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=4CE1B451906527B5E06333F21FACD116&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=74893416&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "doc_id": "71754109",
+   "spisova_znacka": "KSCB 28 INS 20865/2025",
+   "soud": "Krajského soudu v Českých Budějovicích",
+   "dluznik_jmeno": "ITT REAL CZ a.s.",
+   "ico": "24674427",
+   "sidlo": "České Budějovice, B.Smetany 2841/30, PSČ 370 01",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-12-10",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "âNRGD2FWDYLD7GLNZ VIN: TMBAG7NE4J0330514 RZ: 1UV4551 rok výroby: 2018 Tachometr: 205.000 km",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Mgr. Vladimír Vladimír Mazurkovi",
+    "email": "mazurkovic-insolvence@seznam.cz",
+    "telefon": "792 317 396",
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správce podal návrh na zpeněžení majetkové podstaty mimo dražbu (dlužník: ITT REAL CZ a.s.): movitý majetek (1 položka). Klasifikováno heuristicky – ověřit v dokumentu.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-10",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71754109",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2026-12-10",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71754297",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2026-12-10",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71754042",
+     "kategorie": "zprava"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71754109",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=3F0D551E0648E9BDE06333F21FACD6F7&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=24674427&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "heuristic",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "doc_id": "71760625",
+   "spisova_znacka": "MSPH 78 INS 20231/2025",
+   "soud": "Městského soudu v Praze",
+   "dluznik_jmeno": "DIVETPHARMA spol. s r.o.",
+   "ico": "24156141",
+   "sidlo": "Praha 2, Koperníkova 1490/11, PSČ 120 00, Okres Hlavní město Praha",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-12-10",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Drobný movitý majetek a skladové zásoby - 16 položek dle přílohy č. 1 soupisu majetkové podstaty (položka č. 2 soupisu)",
+     "navrhovana_cena": null,
+     "kupujici": null
+    },
+    {
+     "typ": "movity",
+     "popis": "Osobní automobil Land Rover Discovery 4 3.0, RZ 3AZ6454, VIN SALLAAAM6DA697772, první registrace 18.11.2013 (položka č. 5 soupisu)",
+     "navrhovana_cena": null,
+     "kupujici": null
+    },
+    {
+     "typ": "movity",
+     "popis": "Osobní automobil Škoda Octavia, RZ 5AH1964, VIN TMBAJ7NE4G0196288, první registrace 11.3.2016 (položka č. 6 soupisu)",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "AS ZIZLAVSKY v.o.s.",
+    "email": null,
+    "telefon": null,
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas s prodejem mimo dražbu u tří položek movitého majetku dlužníka DIVETPHARMA spol. s r.o. - drobného majetku se skladovými zásobami a dvou osobních vozidel (Land Rover Discovery 4 a Škoda Octavia). Konkrétní kupní ceny ani zájemci nejsou v textu uvedeni, prodej má proběhnout formou veřejné inzerce zájemci s nejvyšší nabídkou.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-10",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71760625",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2026-12-10",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71760743",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_1054",
+     "datum": "2026-08-03",
+     "popis": "Zpráva insolvenčního správce",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70345534",
+     "kategorie": "zprava"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71760625",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=41A8C8CAAEDCE9ADE06333F21FACE3B0&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=24156141&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "doc_id": "71755767",
+   "spisova_znacka": "MSPH 79 INS 13447/2019",
+   "soud": "Městského soudu v Praze",
+   "dluznik_jmeno": "Tip-Ex Partner, s.r.o.",
+   "ico": "61063045",
+   "sidlo": "Praha 5, Elišky Přemyslovny 1343, PSČ 156 00",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-12-10",
+   "priorita": "nizka",
+   "assets": [
+    {
+     "typ": "nehmotny",
+     "popis": "Pohledávka za panem Petrem Rožněm, nar. 18.7.1961, bytem Bratislava, Slovenská republika, z titulu náhrady nákladů řízení v celkové výši 26 741 Kč (přiznaná rozsudkem Obvodního soudu pro Prahu 5 č.j. 4 C 31/2018-162 a rozsudkem Městského soudu v Praze č.j. 62 Co 20/2023-201), vymáhaná v exekuci vedené Mgr. Tomášem Pospíchalem, Exekutorský úřad Nymburk, sp. zn. 070 EX 769/23",
+     "navrhovana_cena": "2085 CZK",
+     "kupujici": "Adam Gálik, nar. 20.8.1995, bytem Komenského 583/3, 058 01 Poprad, Slovenská republika"
+    }
+   ],
+   "spravce": {
+    "jmeno": "TP Insolvence, v.o.s., Mgr. Jan Tomaier (ohlášený společník)",
+    "email": "office@tpinsolvence.cz",
+    "telefon": null,
+    "datova_schranka": "c8awkgc"
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas se zpeněžením pohledávky dlužníka Tip-Ex Partner, s.r.o. za panem Petrem Rožněm (nar. 18.7.1961) v nominální výši 26 741 Kč mimo dražbu, a to kupujícímu Adamu Gálikovi za kupní cenu 2 085 Kč.",
+   "soupis": {
+    "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=49682013",
+    "datum": "2022-01-12",
+    "popis": "Soupis majetkové podstaty - doplnění"
+   },
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-10",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71755767",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_347",
+     "datum": "2026-10-06",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71052688",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_454",
+     "datum": "2022-01-12",
+     "popis": "Soupis majetkové podstaty - doplnění",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=49682013",
+     "kategorie": "soupis"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2026-10-13",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71129603",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2026-07-24",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70247918",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2026-04-21",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=67556273",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2026-10-15",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71176367",
+     "kategorie": "prodej"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71755767",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=8D74FE1E5563658EE05333F21FACC455&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=61063045&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-10"
+  },
   {
    "doc_id": "71740317",
    "spisova_znacka": "KSPH 83 INS 14547/2026",
@@ -105,6 +383,13 @@
      "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71737995",
      "kategorie": "navrh"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2026-12-10",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71756290",
+     "kategorie": "prodej"
     }
    ],
    "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71737995",
@@ -1457,6 +1742,13 @@
      "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71661931",
      "kategorie": "navrh"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2026-12-10",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71758689",
+     "kategorie": "prodej"
     }
    ],
    "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71661931",
@@ -1878,6 +2170,13 @@
      "popis": "Výpis z katastru nemovitostí",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=46518030",
      "kategorie": "katastr"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2026-12-10",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71759483",
+     "kategorie": "prodej"
     }
    ],
    "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71649649",
@@ -12210,6 +12509,13 @@
     "popis": "Soupis majetkové podstaty - doplnění"
    },
    "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-10",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71755767",
+     "kategorie": "navrh"
+    },
     {
      "kod": "I_347",
      "datum": "2026-10-06",
