@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:45:49+00:00",
+ "generated_at": "2026-12-11T20:57:14+00:00",
  "window": {
   "from": "2026-07-22",
   "to": "2026-12-10"
@@ -9,7 +9,7 @@
   "vysoka": 118,
   "stredni": 158,
   "nizka": 104,
-  "new_7d": 34,
+  "new_7d": 29,
   "cases": 328
  },
  "opportunities": [
@@ -341,6 +341,13 @@
      "popis": "Soupis majetkové podstaty",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71391294",
      "kategorie": "soupis"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2026-12-11",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71767907",
+     "kategorie": "prodej"
     }
    ],
    "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71740317",
@@ -1747,7 +1754,7 @@
      "kod": "I_535",
      "datum": "2026-12-10",
      "popis": "Usnesení o prodeji mimo dražbu",
-     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71758689",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71765178",
      "kategorie": "prodej"
     }
    ],
