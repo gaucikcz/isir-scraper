@@ -1,18 +1,309 @@
 {
- "generated_at": "2026-12-13T19:08:30+00:00",
+ "generated_at": "2026-12-14T20:58:01+00:00",
  "window": {
   "from": "2026-07-22",
-  "to": "2026-12-10"
+  "to": "2026-12-14"
  },
  "stats": {
-  "total": 380,
-  "vysoka": 118,
-  "stredni": 158,
+  "total": 384,
+  "vysoka": 120,
+  "stredni": 160,
   "nizka": 104,
-  "new_7d": 26,
-  "cases": 328
+  "new_7d": 30,
+  "cases": 331
  },
  "opportunities": [
+  {
+   "doc_id": "71784162",
+   "spisova_znacka": "KSPH 71 INS 3895/2026",
+   "soud": "Krajského soudu v Praze",
+   "dluznik_jmeno": "Dagmar Minková",
+   "ico": "40068714",
+   "sidlo": "Praha, Na Lučinách 2535/1, PSČ 130 00, Okres Hlavní město Praha",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-14",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Vybavení oční optiky Nymburk (Tyršova, č.p. ..., nebytové prostory č. 1) - 13 soupisových položek: Dlouhý PC stůl IKEA, Vyšetřovací jednotka (elektrické křeslo s ovládacím panelem, hlavice foropteru, polarizační LCD monitor a stolek CT), Autorefraktokeratometr ARK, Elektrický stolek se zdvihovým motorem CANTON CT, Sada vyšetřovacích skel M vč. zkušební obruby RS, Štěrbinová lampa Link SL vč. stolk",
+     "navrhovana_cena": "225000 CZK",
+     "kupujici": "Oční Milovice s.r.o., IČO neuvedeno, Pod Lesy, Mladá - Milovice, jednatel MUDr. Ján Deme"
+    },
+    {
+     "typ": "movity",
+     "popis": "Vybavení oční optiky Nymburk - cca 50 soupisových položek: dioptrické obruby, sluneční brýle, pouzdra a kazety na brýle, otočný stojan na sluneční brýle, tyče na vystavení brýlí, zásuvkové skříňky, vysoká a nízká vitrína, POS stojan Windtalker City TWG1WR, rozkládací pohovka, skříňka Stellcase, tiskárna Canon LaserJet Pro MFP 1309, elektrické topidlo Sencor SF 2003, otočná židle Bob, koženková žid",
+     "navrhovana_cena": "185000 CZK",
+     "kupujici": "OPTIK JAS s.r.o., sídlem Tuchorazská, Český Brod, jednatelka Markéta Tesaříková, DiS."
+    }
+   ],
+   "spravce": {
+    "jmeno": "Ing. Dominik Hart, osvědčený společník, Hart Partners v.o.s.",
+    "email": "platini@hartpartners.cz",
+    "telefon": "+420 606 480 007",
+    "datova_schranka": "6mmfd4b"
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas s prodejem vybavení a zásob bývalé provozovny oční optiky dlužnice v Nymburku mimo dražbu dvěma zájemcům - celková nabízená kupní cena činí 410 000 Kč (225 000 Kč od Oční Milovice s.r.o. a 185 000 Kč od OPTIK JAS s.r.o.).",
+   "soupis": {
+    "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71147175",
+    "datum": "2026-10-14",
+    "popis": "Soupis majetkové podstaty"
+   },
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-14",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71784162",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_334",
+     "datum": "2026-10-14",
+     "popis": "Soupis majetkové podstaty",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71147175",
+     "kategorie": "soupis"
+    },
+    {
+     "kod": "I_454",
+     "datum": "2026-08-07",
+     "popis": "Soupis majetkové podstaty - doplnění",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70416698",
+     "kategorie": "soupis"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71784162",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=4B77D8EECEF6E229E06333F21FAC1C6A&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=40068714&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "doc_id": "71786664",
+   "spisova_znacka": "MSPH 94 INS 19948/2025",
+   "soud": "Městského soudu v Praze",
+   "dluznik_jmeno": "Jaroslav Váchal",
+   "ico": "71149023",
+   "sidlo": "Praha 6, Na Petřinách 291/66, PSČ 162 00",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-14",
+   "priorita": "vysoka",
+   "assets": [
+    {
+     "typ": "nemovity",
+     "popis": "i) zájemci o koupi jsou již dohodnuti i s vlastníkem druhého spoluvlastnického podílu na jeho koupi za stejnou kupní cenu (celková kupní cena za celou bytovou jednotku činí 4.100.000,- Kč)",
+     "navrhovana_cena": "4100000 CZK",
+     "kupujici": null
+    },
+    {
+     "typ": "nehmotny",
+     "popis": "iv) výtěžek zpeněžení bude dostačující pro 100% uspokojení všech zjištěných pohledávek, vč. pohledáívek věřitelů, přihlášených z dědického řízení",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Mgr. Marek Sochor",
+    "email": "aksochor@aksochor.cz",
+    "telefon": "568 847 771",
+    "datova_schranka": "ydqijr9"
+   },
+   "shrnuti": "Insolvenční správce podal návrh na zpeněžení majetkové podstaty mimo dražbu (dlužník: Jaroslav Váchal): nemovitý majetek, nehmotný majetek (2 položky). Navrhovaná cena 4100000 CZK. Klasifikováno heuristicky – ověřit v dokumentu.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-14",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71786664",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71786664",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=4153D1DD2607C51FE06333F21FACA229&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=71149023&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "heuristic",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "doc_id": "71787211",
+   "spisova_znacka": "MSPH 78 INS 19177/2025",
+   "soud": "Městského soudu v Praze",
+   "dluznik_jmeno": "Cars & Precision s.r.o.",
+   "ico": "24684872",
+   "sidlo": "Praha 5, Ke koulce 646/2, PSČ 150 00, Okres Hlavní město Praha",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-12-14",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Nákladní přívěs VEZEKO IMOLA, RZ 2K2 4391, VIN TJ5SKL00071012486, datum první registrace 8. 1. 2008",
+     "navrhovana_cena": null,
+     "kupujici": null
+    },
+    {
+     "typ": "movity",
+     "popis": "Drobný movitý majetek dle přílohy č. 1 soupisu majetkové podstaty, umístěný na adrese Zemědělská 8, Havířov – Dolní Datyně",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "AS ZIZLAVSKY, v.o.s.",
+    "email": null,
+    "telefon": null,
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas s prodejem movitého majetku (nákladní přívěs a drobný movitý majetek) mimo dražbu formou veřejné inzerce, bez uvedení konkrétní ceny.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-14",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71787211",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71787211",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=40B79DCB4DE17BB6E06333F21FAC7610&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=24684872&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "doc_id": "71785599",
+   "spisova_znacka": "KSOS 37 INS 10270/2024",
+   "soud": "Krajského soudu v Ostravě",
+   "dluznik_jmeno": "Liberty Ostrava a.s.",
+   "ico": "45193258",
+   "sidlo": "Ostrava, Vratimovská 689/117, PSČ 719 00",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-12-14",
+   "priorita": "vysoka",
+   "assets": [
+    {
+     "typ": "nemovity",
+     "popis": "Pozemky parc. č. 1189, 1190, 1203/4, 1211/1, 1211/2, 1212, 1213/1, 1213/2, 1214, 1215, 1216/1, 1216/2, 1217, 1239, 1240/8, 1240/9, 1242/1, 1242/2, 1245, 1247, 1248, 1249, 1250, 1252, 1253/1, 1253/2, 1254 a 1256, zapsané na LV č. 896, k.ú. Bartovice, obec Ostrava (soubor 'Halda Bartovice'), včetně součástí a příslušenství",
+     "navrhovana_cena": "75036780 CZK bez DPH",
+     "kupujici": "JEKAER SPV a.s., IČO: 30253969"
+    },
+    {
+     "typ": "movity",
+     "popis": "Související stavby a zařízení evidované dlužníkem pod inventárními čísly 23000167, 23000168, 24100313, 24100332, 26200104, 26300170, 26800025 a 28100183 (součást souboru 'Halda Bartovice')",
+     "navrhovana_cena": "75036780 CZK bez DPH",
+     "kupujici": "JEKAER SPV a.s., IČO: 30253969"
+    }
+   ],
+   "spravce": {
+    "jmeno": "TP Insolvence, v.o.s. - JUDr. Ing. Šimon Peták, Ph.D., LL.M.",
+    "email": null,
+    "telefon": null,
+    "datova_schranka": "jhyaeqv"
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas se zpeněžením souboru pozemků a souvisejících staveb/zařízení ('Halda Bartovice') v k.ú. Bartovice mimo dražbu formou přímého prodeje společnosti JEKAER SPV a.s. za celkovou kupní cenu 75 036 780 Kč bez DPH.",
+   "soupis": {
+    "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=69189223",
+    "datum": "2026-05-29",
+    "popis": "Soupis majetkové podstaty - změna"
+   },
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-14",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71785599",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_347",
+     "datum": "2026-11-20",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71544657",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_347",
+     "datum": "2026-10-27",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71292636",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_538",
+     "datum": "2026-05-29",
+     "popis": "Soupis majetkové podstaty - změna",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=69189223",
+     "kategorie": "soupis"
+    },
+    {
+     "kod": "I_454",
+     "datum": "2025-10-13",
+     "popis": "Soupis majetkové podstaty - doplnění",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=63527588",
+     "kategorie": "soupis"
+    },
+    {
+     "kod": "I_538",
+     "datum": "2025-09-30",
+     "popis": "Soupis majetkové podstaty - změna",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=63394031",
+     "kategorie": "soupis"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2026-11-12",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71466004",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_1054",
+     "datum": "2026-10-27",
+     "popis": "Zpráva insolvenčního správce",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71295057",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_1054",
+     "datum": "2026-10-27",
+     "popis": "Zpráva insolvenčního správce",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71292732",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2026-12-01",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71715837",
+     "kategorie": "prodej"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2026-11-03",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71351765",
+     "kategorie": "prodej"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2026-09-03",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70705784",
+     "kategorie": "prodej"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71785599",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=16A8C93F1AFDFDB7E06333F21FAC5297&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=45193258&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-14"
+  },
   {
    "doc_id": "71758023",
    "spisova_znacka": "KSPA 56 INS 5955/2026",
@@ -3613,6 +3904,13 @@
    "dokumenty": [
     {
      "kod": "I_347",
+     "datum": "2026-12-14",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71785599",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_347",
      "datum": "2026-11-20",
      "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71544657",
@@ -3623,13 +3921,6 @@
      "datum": "2026-10-27",
      "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71292636",
-     "kategorie": "navrh"
-    },
-    {
-     "kod": "I_347",
-     "datum": "2026-04-21",
-     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
-     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=67561110",
      "kategorie": "navrh"
     },
     {
@@ -3676,6 +3967,13 @@
     },
     {
      "kod": "I_535",
+     "datum": "2026-12-01",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71715837",
+     "kategorie": "prodej"
+    },
+    {
+     "kod": "I_535",
      "datum": "2026-11-03",
      "popis": "Usnesení o prodeji mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71351765",
@@ -3686,13 +3984,6 @@
      "datum": "2026-09-03",
      "popis": "Usnesení o prodeji mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70705784",
-     "kategorie": "prodej"
-    },
-    {
-     "kod": "I_535",
-     "datum": "2026-04-28",
-     "popis": "Usnesení o prodeji mimo dražbu",
-     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=67844569",
      "kategorie": "prodej"
     }
    ],
@@ -7913,6 +8204,13 @@
    "dokumenty": [
     {
      "kod": "I_347",
+     "datum": "2026-12-14",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71785599",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_347",
      "datum": "2026-11-20",
      "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71544657",
@@ -7923,13 +8221,6 @@
      "datum": "2026-10-27",
      "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71292636",
-     "kategorie": "navrh"
-    },
-    {
-     "kod": "I_347",
-     "datum": "2026-04-21",
-     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
-     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=67561110",
      "kategorie": "navrh"
     },
     {
@@ -7976,6 +8267,13 @@
     },
     {
      "kod": "I_535",
+     "datum": "2026-12-01",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71715837",
+     "kategorie": "prodej"
+    },
+    {
+     "kod": "I_535",
      "datum": "2026-11-03",
      "popis": "Usnesení o prodeji mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71351765",
@@ -7986,13 +8284,6 @@
      "datum": "2026-09-03",
      "popis": "Usnesení o prodeji mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70705784",
-     "kategorie": "prodej"
-    },
-    {
-     "kod": "I_535",
-     "datum": "2026-04-28",
-     "popis": "Usnesení o prodeji mimo dražbu",
-     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=67844569",
      "kategorie": "prodej"
     }
    ],
