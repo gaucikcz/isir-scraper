@@ -1,18 +1,460 @@
 {
- "generated_at": "2026-12-16T00:26:26+00:00",
+ "generated_at": "2026-12-16T15:29:19+00:00",
  "window": {
   "from": "2026-07-22",
-  "to": "2026-12-15"
+  "to": "2026-12-16"
  },
  "stats": {
-  "total": 392,
-  "vysoka": 121,
-  "stredni": 163,
-  "nizka": 108,
-  "new_7d": 24,
-  "cases": 339
+  "total": 398,
+  "vysoka": 123,
+  "stredni": 164,
+  "nizka": 111,
+  "new_7d": 30,
+  "cases": 344
  },
  "opportunities": [
+  {
+   "doc_id": "71808026",
+   "spisova_znacka": "MSPH 88 INS 9453/2026",
+   "soud": "Městského soudu v Praze",
+   "dluznik_jmeno": "Velvetleaf s.r.o.",
+   "ico": "24264709",
+   "sidlo": "Praha 8, U jízdárny 999/16, PSČ 184 00, Okres Hlavní město Praha",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-12-16",
+   "priorita": "nizka",
+   "assets": [
+    {
+     "typ": "nehmotny",
+     "popis": "V příloze této zprávy insolvenční správce Městskému soudu v Praze předkládá souhlas zástupce věřitelů s prodejem Ochranné známky mimo dražbu dle ustanovení § 286 odst. 1 písm. c) IZ, nejvyšší nabídce.",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Mgr. Filip Urbanec",
+    "email": "ak@akkubalek.cz",
+    "telefon": "+420 385 310 982",
+    "datova_schranka": "i7h4ea7"
+   },
+   "shrnuti": "Insolvenční správce podal návrh na zpeněžení majetkové podstaty mimo dražbu (dlužník: Velvetleaf s.r.o.): nehmotný majetek (1 položka). Podrobnosti jsou v soupisu majetkové podstaty. Klasifikováno heuristicky – ověřit v dokumentu.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-16",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71808026",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_1054",
+     "datum": "2026-11-04",
+     "popis": "Zpráva insolvenčního správce",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71371903",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_1054",
+     "datum": "2026-10-07",
+     "popis": "Zpráva insolvenčního správce",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71071309",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_1054",
+     "datum": "2026-09-24",
+     "popis": "Zpráva insolvenčního správce",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70950361",
+     "kategorie": "zprava"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71808026",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=5264B3B736DFCEF5E06333F21FAC36F9&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=24264709&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "heuristic",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "doc_id": "71809127",
+   "spisova_znacka": "KSBR 3 INS 2559/2026",
+   "soud": "Krajského soudu v Brně",
+   "dluznik_jmeno": "Karel Krumm",
+   "ico": "49404644",
+   "sidlo": "Jihlava, Fibichova 948/13, PSČ 586 01",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-12-16",
+   "priorita": "nizka",
+   "assets": [],
+   "spravce": {
+    "jmeno": "JUDr. Jiřího Pitruna Husova",
+    "email": "info@aiccs.cz",
+    "telefon": "+420 222 755 661",
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správce podal návrh na zpeněžení majetkové podstaty mimo dražbu (dlužník: Karel Krumm). Konkrétní položky majetku se z textu nepodařilo automaticky rozpoznat. Klasifikováno heuristicky – nutná ruční kontrola dokumentu.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-16",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71809127",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71809127",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=4AAEC0668A6DB6DAE06333F21FAC1CE0&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=49404644&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "doc_id": "71814107",
+   "spisova_znacka": "MSPH 96 INS 20232/2024",
+   "soud": "Městského soudu v Praze",
+   "dluznik_jmeno": "Ekoreex Praha, s.r.o.",
+   "ico": "24827517",
+   "sidlo": "Praha 4, Jihlavská 506/42, PSČ 140 00",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-12-16",
+   "priorita": "vysoka",
+   "assets": [
+    {
+     "typ": "nemovity",
+     "popis": "HLAVA - STAVBY s.r.o., IČO 26950421, se sídlem Odeslána výzva k úhradě pohledávky 2x - 12 Faktura VF19-0107 01.01.2020 30.10.20",
+     "navrhovana_cena": "69880 CZK",
+     "kupujici": null
+    },
+    {
+     "typ": "movity",
+     "popis": "Skladové zásoby - materiál pro zdravotně technickou instalaci",
+     "navrhovana_cena": null,
+     "kupujici": null
+    },
+    {
+     "typ": "nehmotny",
+     "popis": "U pohledávek, kde insolvenční správce neobdržel žádnou reakci na svou výzvu, nebo kde nebyly doloženy dostatečné podklady k tvrzenému zániku (neexistenci) těchto pohledávek (či částí těchto pohledávek), popřípadě, kde…",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Ing. Lee Louda",
+    "email": null,
+    "telefon": null,
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správce podal návrh na zpeněžení majetkové podstaty mimo dražbu (dlužník: Ekoreex Praha, s.r.o.): nemovitý majetek, movitý majetek, nehmotný majetek (3 položky). Navrhovaná cena 69880 CZK. Klasifikováno heuristicky – ověřit v dokumentu.",
+   "soupis": {
+    "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70356272",
+    "datum": "2026-08-04",
+    "popis": "Soupis majetkové podstaty"
+   },
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-16",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71814107",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_347",
+     "datum": "2025-05-16",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=62088783",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_334",
+     "datum": "2026-08-04",
+     "popis": "Soupis majetkové podstaty",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70356272",
+     "kategorie": "soupis"
+    },
+    {
+     "kod": "I_334",
+     "datum": "2025-04-22",
+     "popis": "Soupis majetkové podstaty",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=61605092",
+     "kategorie": "soupis"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2026-08-10",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70430244",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2026-02-25",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=65157124",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2025-06-18",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=62245578",
+     "kategorie": "prodej"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71814107",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=27CFC52857352AECE06333F21FAC00A4&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=24827517&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "heuristic",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "doc_id": "71815632",
+   "spisova_znacka": "KSBR 26 INS 2513/2024",
+   "soud": "Krajského soudu v Brně",
+   "dluznik_jmeno": "Bronislava Němcová",
+   "ico": "62178831",
+   "sidlo": "Rosice, U Sýpky 169, PSČ 665 01",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-12-16",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Obraz A. Onishenko - 'Spící žena na kanapi'",
+     "navrhovana_cena": null,
+     "kupujici": null
+    },
+    {
+     "typ": "movity",
+     "popis": "Obraz S. Žalmanková - 'Ptačí klícka, žena s růžemi'",
+     "navrhovana_cena": null,
+     "kupujici": null
+    },
+    {
+     "typ": "movity",
+     "popis": "Obraz S. Šmídová - 'Budu Tě vždy čekat', akryl, cca 100x100 cm",
+     "navrhovana_cena": null,
+     "kupujici": null
+    },
+    {
+     "typ": "movity",
+     "popis": "Obraz E. Jurčíková - 'Kouzlo v zahradě', cca 80x100 cm",
+     "navrhovana_cena": null,
+     "kupujici": null
+    },
+    {
+     "typ": "movity",
+     "popis": "Obraz J. Vlasák - 'Nekonečná oblast bezvědomí', cca 100x100 cm",
+     "navrhovana_cena": null,
+     "kupujici": null
+    },
+    {
+     "typ": "movity",
+     "popis": "Obraz J. Kristen - 'Zelený trh', akryl, cca 100x100 cm",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Indra-Šebesta v.o.s.",
+    "email": "spravce@indrasebesta.cz",
+    "telefon": "537 001 260",
+    "datova_schranka": "uqsje8r"
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas se zpeněžením 6 obrazů dlužnice Bronislavy Němcové (soupis majetkové podstaty, pol. č. 33-38) mimo dražbu formou aukce-licitace prostřednictvím společnosti PROKONZULTA, a.s. Vyvolávací cenu u jednotlivých obrazů určí zprostředkovatel, konkrétní kupní ceny v textu nejsou uvedeny.",
+   "soupis": {
+    "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=68207165",
+    "datum": "2026-05-07",
+    "popis": "Soupis majetkové podstaty"
+   },
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-16",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71815632",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_347",
+     "datum": "2026-10-01",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71006024",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_347",
+     "datum": "2025-08-05",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=62779534",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_334",
+     "datum": "2026-05-07",
+     "popis": "Soupis majetkové podstaty",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=68207165",
+     "kategorie": "soupis"
+    },
+    {
+     "kod": "I_1054",
+     "datum": "2026-11-18",
+     "popis": "Zpráva insolvenčního správce",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71507193",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2026-04-22",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=67616254",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_1054",
+     "datum": "2026-03-17",
+     "popis": "Zpráva insolvenčního správce",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=66097414",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2025-08-25",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=63004559",
+     "kategorie": "prodej"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71815632",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=0F9C72CFACED37A0E06333F21FAC4AC0&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=62178831&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "doc_id": "71807944",
+   "spisova_znacka": "KSOL 10 INS 14974/2023",
+   "soud": "Krajského soudu v Ostravě - pobočka v Olomouci",
+   "dluznik_jmeno": "Ivana Bartoňová",
+   "ico": "73965812",
+   "sidlo": "Olomouc, Resslova 230/19, PSČ 779 00",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-12-16",
+   "priorita": "vysoka",
+   "assets": [
+    {
+     "typ": "nemovity",
+     "popis": "Bytová jednotka č. 557/14, k.ú. Nová Ulice, okres Olomouc, zapsaná na LV č. 557, vč. spoluvlastnického podílu na pozemku, k.ú. Nová Ulice, Katastrální úřad pro Olomoucký kraj, Katastrální pracoviště Olomouc",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "NIRRIS v.o.s., insolvenční správce",
+    "email": "insolvence@nirris.cz",
+    "telefon": "736 777 280",
+    "datova_schranka": "kfwc5q7"
+   },
+   "shrnuti": "Dokument je ve skutečnosti výpis ze soupisu majetkové podstaty (OCR silně poškozený text), nikoliv návrh na zpeněžení mimo dražbu. Zmiňuje se bytová jednotka v k.ú. Nová Ulice, Olomouc, ale bez návrhu kupní ceny či kupujícího a bez jasného textu žádosti o souhlas se zpeněžením mimo dražbu.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-16",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71807944",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_829",
+     "datum": "2023-10-16",
+     "popis": "Výpis z katastru nemovitostí",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=56131037",
+     "kategorie": "katastr"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2024-11-06",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=59947737",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2024-08-02",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=59048775",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2024-10-16",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=59759655",
+     "kategorie": "prodej"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71807944",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=05D81BFE4726095AE06333F21FACE425&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=73965812&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "doc_id": "71816845",
+   "spisova_znacka": "KSPL 20 INS 976/2020",
+   "soud": "Krajského soudu v Plzni",
+   "dluznik_jmeno": "Jan Profes",
+   "ico": null,
+   "sidlo": "Dolní Lukavice, Dolní Lukavice 188, PSČ 334 44, Okres Plzeň-jih",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-16",
+   "priorita": "nizka",
+   "assets": [],
+   "spravce": {
+    "jmeno": "ADL Insolvence, v.o.s.",
+    "email": null,
+    "telefon": null,
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správce podal návrh na zpeněžení majetkové podstaty mimo dražbu (dlužník: Jan Profes). Konkrétní položky majetku se z textu nepodařilo automaticky rozpoznat. Klasifikováno heuristicky – nutná ruční kontrola dokumentu.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-16",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71816845",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_1036",
+     "datum": "2020-09-09",
+     "popis": "Zpráva pro oddlužení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=44310019",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_1036",
+     "datum": "2020-08-20",
+     "popis": "Zpráva pro oddlužení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=44030384",
+     "kategorie": "zprava"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71816845",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=9C4275B103CE5359E05333F21FACD2A4&actSheet=B&pageB=all",
+   "or_url": null,
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-16"
+  },
   {
    "doc_id": "71797525",
    "spisova_znacka": "MSPH 90 INS 4043/2026",
@@ -931,6 +1373,13 @@
      "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71758023",
      "kategorie": "navrh"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2026-12-16",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71809433",
+     "kategorie": "prodej"
     }
    ],
    "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71758023",
@@ -1090,8 +1539,8 @@
    },
    "shrnuti": "Insolvenční správce žádá soud o souhlas se zpeněžením pohledávky dlužníka Tip-Ex Partner, s.r.o. za panem Petrem Rožněm (nar. 18.7.1961) v nominální výši 26 741 Kč mimo dražbu, a to kupujícímu Adamu Gálikovi za kupní cenu 2 085 Kč.",
    "soupis": {
-    "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=49682013",
-    "datum": "2022-01-12",
+    "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71811539",
+    "datum": "2026-12-16",
     "popis": "Soupis majetkové podstaty - doplnění"
    },
    "dokumenty": [
@@ -1108,6 +1557,13 @@
      "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71052688",
      "kategorie": "navrh"
+    },
+    {
+     "kod": "I_454",
+     "datum": "2026-12-16",
+     "popis": "Soupis majetkové podstaty - doplnění",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71811539",
+     "kategorie": "soupis"
     },
     {
      "kod": "I_454",
@@ -2217,6 +2673,13 @@
      "popis": "Soupis majetkové podstaty - doplnění",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=65084979",
      "kategorie": "soupis"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2026-12-16",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71805029",
+     "kategorie": "prodej"
     }
    ],
    "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71707845",
@@ -7948,6 +8411,13 @@
     },
     {
      "kod": "I_332",
+     "datum": "2026-11-25",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71592315",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_332",
      "datum": "2026-03-03",
      "popis": "Zpráva IS o stavu řízení",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=65383198",
@@ -7958,13 +8428,6 @@
      "datum": "2025-12-15",
      "popis": "Zpráva IS o stavu řízení",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=64213606",
-     "kategorie": "zprava"
-    },
-    {
-     "kod": "I_332",
-     "datum": "2025-07-24",
-     "popis": "Zpráva IS o stavu řízení",
-     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=62634652",
      "kategorie": "zprava"
     },
     {
@@ -13386,8 +13849,8 @@
    },
    "shrnuti": "Insolvenční správce žádá soud o souhlas s prodejem (postoupením) pohledávky dlužníka za panem Ing. Václavem Malým mimo dražbu formou výběrového řízení nejvyšší nabídce, případně společně s obdobnými pohledávkami jiného věřitele (jmt insol, v.o.s.); konkrétní kupní cena zatím není stanovena.",
    "soupis": {
-    "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=49682013",
-    "datum": "2022-01-12",
+    "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71811539",
+    "datum": "2026-12-16",
     "popis": "Soupis majetkové podstaty - doplnění"
    },
    "dokumenty": [
@@ -13404,6 +13867,13 @@
      "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71052688",
      "kategorie": "navrh"
+    },
+    {
+     "kod": "I_454",
+     "datum": "2026-12-16",
+     "popis": "Soupis majetkové podstaty - doplnění",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71811539",
+     "kategorie": "soupis"
     },
     {
      "kod": "I_454",
@@ -13982,6 +14452,13 @@
    "dokumenty": [
     {
      "kod": "I_347",
+     "datum": "2026-12-16",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71815632",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_347",
      "datum": "2026-10-01",
      "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71006024",
@@ -14002,6 +14479,13 @@
      "kategorie": "soupis"
     },
     {
+     "kod": "I_1054",
+     "datum": "2026-11-18",
+     "popis": "Zpráva insolvenčního správce",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71507193",
+     "kategorie": "zprava"
+    },
+    {
      "kod": "I_332",
      "datum": "2026-04-22",
      "popis": "Zpráva IS o stavu řízení",
@@ -14013,13 +14497,6 @@
      "datum": "2026-03-17",
      "popis": "Zpráva insolvenčního správce",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=66097414",
-     "kategorie": "zprava"
-    },
-    {
-     "kod": "I_1054",
-     "datum": "2026-01-12",
-     "popis": "Zpráva insolvenčního správce",
-     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=64440951",
      "kategorie": "zprava"
     },
     {
