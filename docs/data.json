@@ -1,18 +1,105 @@
 {
- "generated_at": "2026-12-16T15:29:19+00:00",
+ "generated_at": "2026-12-17T11:00:16+00:00",
  "window": {
   "from": "2026-07-22",
-  "to": "2026-12-16"
+  "to": "2026-12-17"
  },
  "stats": {
-  "total": 398,
-  "vysoka": 123,
+  "total": 399,
+  "vysoka": 124,
   "stredni": 164,
   "nizka": 111,
-  "new_7d": 30,
-  "cases": 344
+  "new_7d": 23,
+  "cases": 345
  },
  "opportunities": [
+  {
+   "doc_id": "71821391",
+   "spisova_znacka": "KSBR 31 INS 1275/2022",
+   "soud": "Krajského soudu v Brně",
+   "dluznik_jmeno": "Lenka Grebeňová",
+   "ico": null,
+   "sidlo": "Jalubí, Jalubí 135, PSČ 687 05",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-17",
+   "priorita": "vysoka",
+   "assets": [
+    {
+     "typ": "nemovity",
+     "popis": "Spoluvlastnický podíl id. 1/3 na parcele č. St. 79/2, výměra 154 m2, zbořeniště, k.ú. Jalubí, LV č. 1276",
+     "navrhovana_cena": null,
+     "kupujici": "Patricie Kuligová"
+    },
+    {
+     "typ": "nemovity",
+     "popis": "Spoluvlastnický podíl id. 1/3 na parcele č. St. 403, výměra 121 m2, zastavěná plocha a nádvoří, jejíž součástí je stavba č.p. 343 - rodinný dům, k.ú. Jalubí, LV č. 1276",
+     "navrhovana_cena": null,
+     "kupujici": "Patricie Kuligová"
+    },
+    {
+     "typ": "nemovity",
+     "popis": "Spoluvlastnický podíl id. 1/3 na parcele č. 3358/20, výměra 224 m2, zahrada, k.ú. Jalubí, LV č. 1276",
+     "navrhovana_cena": null,
+     "kupujici": "Patricie Kuligová"
+    },
+    {
+     "typ": "nemovity",
+     "popis": "Spoluvlastnický podíl id. 1/3 na parcele č. 3358/32, výměra 69 m2, ostatní plocha, k.ú. Jalubí, LV č. 1276",
+     "navrhovana_cena": null,
+     "kupujici": "Patricie Kuligová"
+    },
+    {
+     "typ": "nemovity",
+     "popis": "Spoluvlastnický podíl id. 1/3 na parcele č. 3358/34, výměra 38 m2, ostatní plocha, k.ú. Jalubí, LV č. 1276",
+     "navrhovana_cena": null,
+     "kupujici": "Patricie Kuligová"
+    }
+   ],
+   "spravce": {
+    "jmeno": "Mgr. Petr Schiller",
+    "email": "schiller.is@seznam.cz",
+    "telefon": "+420724149490",
+    "datova_schranka": "ucfaeab"
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas s prodejem spoluvlastnického podílu id. 1/3 dlužnice na pěti nemovitostech (pozemky a rodinný dům) v k.ú. Jalubí, LV č. 1276, mimo dražbu zájemkyni Patricii Kuligové za celkovou kupní cenu 300.000 Kč.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-17",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71821391",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2025-02-04",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=60788652",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2024-02-12",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=57287863",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2023-01-06",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=53254771",
+     "kategorie": "zprava"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71821391",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=D60EFEE689684D68E05333F21FAC3DF8&actSheet=B&pageB=all",
+   "or_url": null,
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-17"
+  },
   {
    "doc_id": "71808026",
    "spisova_znacka": "MSPH 88 INS 9453/2026",
@@ -2217,6 +2304,13 @@
      "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71721873",
      "kategorie": "navrh"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2026-12-17",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71819962",
+     "kategorie": "prodej"
     }
    ],
    "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71721873",
@@ -2784,6 +2878,13 @@
      "popis": "Zpráva IS o stavu řízení",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70263507",
      "kategorie": "zprava"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2026-12-17",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71824739",
+     "kategorie": "prodej"
     }
    ],
    "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71705871",
