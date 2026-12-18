@@ -1,18 +1,85 @@
 {
- "generated_at": "2026-12-17T11:00:16+00:00",
+ "generated_at": "2026-12-18T10:36:15+00:00",
  "window": {
   "from": "2026-07-22",
-  "to": "2026-12-17"
+  "to": "2026-12-18"
  },
  "stats": {
-  "total": 399,
+  "total": 400,
   "vysoka": 124,
-  "stredni": 164,
+  "stredni": 165,
   "nizka": 111,
-  "new_7d": 23,
+  "new_7d": 20,
   "cases": 345
  },
  "opportunities": [
+  {
+   "doc_id": "71834193",
+   "spisova_znacka": "KSPH 71 INS 3895/2026",
+   "soud": "Krajského soudu v Praze",
+   "dluznik_jmeno": "Dagmar Minková",
+   "ico": "40068714",
+   "sidlo": "Praha, Na Lučinách 2535/1, PSČ 130 00, Okres Hlavní město Praha",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-18",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Movitý majetek tvořící vybavení bývalé provozovny oční optiky v Nymburce (přístroje, vybavení optiky), nacházející se v pronajatých prostorách v Nymburce",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Hart Partners v.o.s., Ing. Dominik Hart, ohlášený společník",
+    "email": null,
+    "telefon": null,
+    "datova_schranka": "6mmfd4b"
+   },
+   "shrnuti": "Insolvenční správce žádá o přehodnocení podmínek zpeněžení movitého majetku (vybavení bývalé provozovny oční optiky v Nymburce) mimo dražbu a zkrácení doby dalšího nabízení. Dosud získané nabídky na odkup tohoto majetku činí v souhrnu částku, jejíž konkrétní výše je v textu anonymizována (uvedeno jako ' Kč'), konkrétní navrhovaná kupní cena ani kupující tak z textu nejsou zjistitelní.",
+   "soupis": {
+    "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71147175",
+    "datum": "2026-10-14",
+    "popis": "Soupis majetkové podstaty"
+   },
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-18",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71834193",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_347",
+     "datum": "2026-12-14",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71784162",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_334",
+     "datum": "2026-10-14",
+     "popis": "Soupis majetkové podstaty",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71147175",
+     "kategorie": "soupis"
+    },
+    {
+     "kod": "I_454",
+     "datum": "2026-08-07",
+     "popis": "Soupis majetkové podstaty - doplnění",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70416698",
+     "kategorie": "soupis"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71834193",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=4B77D8EECEF6E229E06333F21FAC1C6A&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=40068714&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-18"
+  },
   {
    "doc_id": "71821391",
    "spisova_znacka": "KSBR 31 INS 1275/2022",
@@ -268,6 +335,13 @@
      "popis": "Soupis majetkové podstaty",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=61605092",
      "kategorie": "soupis"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2026-12-17",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71827582",
+     "kategorie": "zprava"
     },
     {
      "kod": "I_332",
@@ -1149,6 +1223,13 @@
     "popis": "Soupis majetkové podstaty"
    },
    "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-18",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71834193",
+     "kategorie": "navrh"
+    },
     {
      "kod": "I_347",
      "datum": "2026-12-14",
