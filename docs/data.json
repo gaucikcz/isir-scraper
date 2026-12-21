@@ -1,18 +1,53 @@
 {
- "generated_at": "2026-12-20T10:11:29+00:00",
+ "generated_at": "2026-12-21T11:52:27+00:00",
  "window": {
   "from": "2026-07-22",
-  "to": "2026-12-18"
+  "to": "2026-12-21"
  },
  "stats": {
-  "total": 400,
+  "total": 401,
   "vysoka": 124,
   "stredni": 165,
-  "nizka": 111,
-  "new_7d": 20,
-  "cases": 345
+  "nizka": 112,
+  "new_7d": 21,
+  "cases": 346
  },
  "opportunities": [
+  {
+   "doc_id": "71850664",
+   "spisova_znacka": "KSPL 66 INS 16471/2025",
+   "soud": "Krajského soudu v Plzni",
+   "dluznik_jmeno": "Ladislava Hejlová",
+   "ico": "46822275",
+   "sidlo": "Mnichov, Sítiny 31, PSČ 353 01, Okres Cheb",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-21",
+   "priorita": "nizka",
+   "assets": [],
+   "spravce": {
+    "jmeno": null,
+    "email": null,
+    "telefon": null,
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správce podal návrh na zpeněžení majetkové podstaty mimo dražbu (dlužník: Ladislava Hejlová). Konkrétní položky majetku se z textu nepodařilo automaticky rozpoznat. Klasifikováno heuristicky – nutná ruční kontrola dokumentu.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-21",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71850664",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71850664",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=3A2CF0F9DC96C171E06333F21FACD972&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=46822275&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-21"
+  },
   {
    "doc_id": "71834193",
    "spisova_znacka": "KSPH 71 INS 3895/2026",
@@ -481,6 +516,13 @@
      "popis": "Zpráva insolvenčního správce",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=66097414",
      "kategorie": "zprava"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2026-12-21",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71852269",
+     "kategorie": "prodej"
     },
     {
      "kod": "I_535",
@@ -14680,6 +14722,13 @@
      "popis": "Zpráva insolvenčního správce",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=66097414",
      "kategorie": "zprava"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2026-12-21",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71852269",
+     "kategorie": "prodej"
     },
     {
      "kod": "I_535",
