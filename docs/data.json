@@ -1,18 +1,130 @@
 {
- "generated_at": "2026-12-21T11:52:27+00:00",
+ "generated_at": "2026-12-22T11:40:44+00:00",
  "window": {
   "from": "2026-07-22",
   "to": "2026-12-21"
  },
  "stats": {
-  "total": 401,
+  "total": 403,
   "vysoka": 124,
-  "stredni": 165,
+  "stredni": 167,
   "nizka": 112,
-  "new_7d": 21,
-  "cases": 346
+  "new_7d": 19,
+  "cases": 348
  },
  "opportunities": [
+  {
+   "doc_id": "71856549",
+   "spisova_znacka": "MSPH 91 INS 23993/2025",
+   "soud": "Městského soudu v Praze",
+   "dluznik_jmeno": "EPrag s.r.o.",
+   "ico": "07621779",
+   "sidlo": "Praha 2, U tržnice 1180/6, PSČ 120 00",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-12-21",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Osobní automobil Citroën Berlingo 1.5 BlueHDi 100 Feel, VIN VR7ECYHYCLJ773950, RZ 5SA0993, rok výroby 2020",
+     "navrhovana_cena": "150000 CZK vč. DPH",
+     "kupujici": "Vladimír Makarič"
+    }
+   ],
+   "spravce": {
+    "jmeno": "Mgr. Petr Budzinski",
+    "email": "petr@budzinski.cz",
+    "telefon": "775 719 359",
+    "datova_schranka": "thmxt95"
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas s prodejem osobního automobilu Citroën Berlingo mimo dražbu konkrétnímu zájemci (dlouhodobému držiteli vozidla) za kupní cenu 150 000 Kč vč. DPH.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-21",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71856549",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71856549",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=45B841BA4503884DE06333F21FAC4D9D&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=07621779&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "doc_id": "71856212",
+   "spisova_znacka": "KSPL 51 INS 14618/2023",
+   "soud": "Krajského soudu v Plzni",
+   "dluznik_jmeno": "TRILUMA s.r.o.",
+   "ico": "06107931",
+   "sidlo": "Plzeň, Krašovská 2265/7, PSČ 323 00",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-12-21",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Osobní automobil Audi A8, rok výroby 2004, RZ: 7AT6416, VIN: WAUZZZ4E54N024145, nepojízdné, poškozené vozidlo (sepsáno pod položkou č. 2 soupisu majetkové podstaty)",
+     "navrhovana_cena": "500 EUR",
+     "kupujici": "Gruzínsko-česko-slovenská obchodní komora, z.s., IČO 03236820, se sídlem Pařížská 130/26, Josefov, 110 00 Praha 1"
+    }
+   ],
+   "spravce": {
+    "jmeno": "JUDr. Ing. Pavel Fabian, insolvenční správce dlužníka TRILUMA s.r.o.",
+    "email": "insolvence@fabianpartners.cz",
+    "telefon": "+420 530 331 877, +420 608 617 091",
+    "datova_schranka": "ztn9k46"
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas s prodejem nepojízdného a poškozeného vozidla Audi A8 (r.v. 2004) mimo dražbu za kupní cenu 500 EUR, kupujícím má být Gruzínsko-česko-slovenská obchodní komora, z.s. Zástupce věřitelů (REHEAT s.r.o.) s prodejem již souhlas vyslovil.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-21",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71856212",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_347",
+     "datum": "2026-03-06",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=65607511",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2025-07-15",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=62511163",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2024-12-23",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=60413849",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2024-09-10",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=59401228",
+     "kategorie": "zprava"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71856212",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=055F8AFDEBDB7189E06333F21FAC5916&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=06107931&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "ocr",
+   "classified_by": "llm",
+   "first_seen": "2026-12-22"
+  },
   {
    "doc_id": "71850664",
    "spisova_znacka": "KSPL 66 INS 16471/2025",
@@ -1499,6 +1611,13 @@
     },
     {
      "kod": "I_535",
+     "datum": "2026-12-22",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71865483",
+     "kategorie": "prodej"
+    },
+    {
+     "kod": "I_535",
      "datum": "2026-12-01",
      "popis": "Usnesení o prodeji mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71715837",
@@ -1509,13 +1628,6 @@
      "datum": "2026-11-03",
      "popis": "Usnesení o prodeji mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71351765",
-     "kategorie": "prodej"
-    },
-    {
-     "kod": "I_535",
-     "datum": "2026-09-03",
-     "popis": "Usnesení o prodeji mimo dražbu",
-     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70705784",
      "kategorie": "prodej"
     }
    ],
@@ -5238,6 +5350,13 @@
     },
     {
      "kod": "I_535",
+     "datum": "2026-12-22",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71865483",
+     "kategorie": "prodej"
+    },
+    {
+     "kod": "I_535",
      "datum": "2026-12-01",
      "popis": "Usnesení o prodeji mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71715837",
@@ -5248,13 +5367,6 @@
      "datum": "2026-11-03",
      "popis": "Usnesení o prodeji mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71351765",
-     "kategorie": "prodej"
-    },
-    {
-     "kod": "I_535",
-     "datum": "2026-09-03",
-     "popis": "Usnesení o prodeji mimo dražbu",
-     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70705784",
      "kategorie": "prodej"
     }
    ],
@@ -9538,6 +9650,13 @@
     },
     {
      "kod": "I_535",
+     "datum": "2026-12-22",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71865483",
+     "kategorie": "prodej"
+    },
+    {
+     "kod": "I_535",
      "datum": "2026-12-01",
      "popis": "Usnesení o prodeji mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71715837",
@@ -9548,13 +9667,6 @@
      "datum": "2026-11-03",
      "popis": "Usnesení o prodeji mimo dražbu",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71351765",
-     "kategorie": "prodej"
-    },
-    {
-     "kod": "I_535",
-     "datum": "2026-09-03",
-     "popis": "Usnesení o prodeji mimo dražbu",
-     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70705784",
      "kategorie": "prodej"
     }
    ],
