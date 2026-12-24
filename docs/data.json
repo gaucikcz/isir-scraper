@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:31:01+00:00",
+ "generated_at": "2026-12-24T11:31:19+00:00",
  "window": {
   "from": "2026-07-22",
   "to": "2026-12-21"
@@ -9,7 +9,7 @@
   "vysoka": 124,
   "stredni": 167,
   "nizka": 112,
-  "new_7d": 19,
+  "new_7d": 5,
   "cases": 348
  },
  "opportunities": [
