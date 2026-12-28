@@ -1,18 +1,53 @@
 {
- "generated_at": "2026-12-27T11:11:58+00:00",
+ "generated_at": "2026-12-28T13:11:09+00:00",
  "window": {
   "from": "2026-07-22",
-  "to": "2026-12-21"
+  "to": "2026-12-28"
  },
  "stats": {
-  "total": 403,
+  "total": 404,
   "vysoka": 124,
   "stredni": 167,
-  "nizka": 112,
-  "new_7d": 3,
-  "cases": 348
+  "nizka": 113,
+  "new_7d": 4,
+  "cases": 349
  },
  "opportunities": [
+  {
+   "doc_id": "71886323",
+   "spisova_znacka": "KSBR 30 INS 15667/2025",
+   "soud": "Krajského soudu v Brně",
+   "dluznik_jmeno": "Pavel Mareš",
+   "ico": "05281989",
+   "sidlo": "Bystřice nad Pernštejnem, Rud. Vaška 556, PSČ 593 01",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-12-28",
+   "priorita": "nizka",
+   "assets": [],
+   "spravce": {
+    "jmeno": null,
+    "email": "mlcoch.jiri@email.cz",
+    "telefon": "+420 602 509 930",
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správce podal návrh na zpeněžení majetkové podstaty mimo dražbu (dlužník: Pavel Mareš). Konkrétní položky majetku se z textu nepodařilo automaticky rozpoznat. Klasifikováno heuristicky – nutná ruční kontrola dokumentu.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-28",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71886323",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71886323",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=3ABFFA9EC81C75B4E06333F21FACC158&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=05281989&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-28"
+  },
   {
    "doc_id": "71856549",
    "spisova_znacka": "MSPH 91 INS 23993/2025",
