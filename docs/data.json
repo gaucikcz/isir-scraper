@@ -1,18 +1,169 @@
 {
- "generated_at": "2026-12-28T13:11:09+00:00",
+ "generated_at": "2026-12-29T12:36:26+00:00",
  "window": {
   "from": "2026-07-22",
-  "to": "2026-12-28"
+  "to": "2026-12-29"
  },
  "stats": {
-  "total": 404,
-  "vysoka": 124,
-  "stredni": 167,
+  "total": 407,
+  "vysoka": 126,
+  "stredni": 168,
   "nizka": 113,
-  "new_7d": 4,
-  "cases": 349
+  "new_7d": 6,
+  "cases": 352
  },
  "opportunities": [
+  {
+   "doc_id": "71892080",
+   "spisova_znacka": "KSBR 47 INS 23456/2025",
+   "soud": "Krajského soudu v Brně",
+   "dluznik_jmeno": "Pavel Zimmer",
+   "ico": null,
+   "sidlo": "Vyškov, Brněnská 44/48, PSČ 682 01",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-29",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Osobní automobil Škoda Octavia, RZ 7T19170, VIN TMBJF25J***** (nejvyšší nabídce zájemce)",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Růnová v.o.s., insolvenční správce",
+    "email": "ins@runova.cz",
+    "telefon": null,
+    "datova_schranka": "tankyp"
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas s prodejem osobního automobilu Škoda Octavia z majetkové podstaty dlužníka Pavla Zimmera mimo dražbu, formou přímého prodeje zájemci s nejvyšší nabídkou. Konkrétní navrhovaná cena ani kupující nejsou v textu uvedeny.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-29",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71892080",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71892080",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=45BBCD25339A8839E06333F21FAC7757&actSheet=B&pageB=all",
+   "or_url": null,
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "doc_id": "71893505",
+   "spisova_znacka": "KSOL 10 INS 6783/2022",
+   "soud": "Krajského soudu v Ostravě - pobočka v Olomouci",
+   "dluznik_jmeno": "Petr Chmelař",
+   "ico": null,
+   "sidlo": "Přerov, Sportovní 246/1, PSČ 751 24",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-29",
+   "priorita": "vysoka",
+   "assets": [
+    {
+     "typ": "nemovity",
+     "popis": "Spoluvlastnický podíl o velikosti 1/6 na bytové jednotce č. 430/31 v budově Přerov I-Město, č. p. 430 (LV č. 16454), na pozemku p. č. 4394/49 (LV č. 16454), vše k. ú. Přerov, obec Přerov, včetně odpovídajících spoluvlastnických podílů o velikosti 6928/227377 na společných částech bytového domu č.p. 430 a na pozemku p.č. 4394/49, zapsáno na LV č. 16778 pro k.ú. Přerov, okr. Přerov",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Mgr. Radek Frkal, advokát a insolvenční správce",
+    "email": "mgr.radekfrkal@frkal.cz",
+    "telefon": "+420 545 175 455 / mobil +420 607 549 015",
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas s prodejem spoluvlastnického podílu 1/6 na bytové jednotce a souvisejícím pozemku v k.ú. Přerov mimo dražbu, a to prodejem nejvyšší nabídce; konkrétní kupní cena v dokumentu uvedena není.",
+   "soupis": {
+    "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71740912",
+    "datum": "2026-12-09",
+    "popis": "Soupis majetkové podstaty - doplnění"
+   },
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-29",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71893505",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_454",
+     "datum": "2026-12-09",
+     "popis": "Soupis majetkové podstaty - doplnění",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71740912",
+     "kategorie": "soupis"
+    },
+    {
+     "kod": "I_334",
+     "datum": "2022-08-26",
+     "popis": "Soupis majetkové podstaty",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=52030715",
+     "kategorie": "soupis"
+    },
+    {
+     "kod": "I_829",
+     "datum": "2022-05-06",
+     "popis": "Výpis z katastru nemovitostí",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=50934573",
+     "kategorie": "katastr"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71893505",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=DB7CF748A19826B7E05333F21FAC15D7&actSheet=B&pageB=all",
+   "or_url": null,
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "doc_id": "71893856",
+   "spisova_znacka": "KSBR 30 INS 3283/2022",
+   "soud": "Krajského soudu v Brně",
+   "dluznik_jmeno": "Martina Trávníčková",
+   "ico": null,
+   "sidlo": "Pačlavice, Pornice 89, PSČ 768 33",
+   "stav_rizeni": "Povoleno oddlužení",
+   "datum_podani": "2026-12-29",
+   "priorita": "vysoka",
+   "assets": [
+    {
+     "typ": "nemovity",
+     "popis": "Spoluvlastnický podíl o velikosti id. 1/8 na pozemku parc. č. 478/2, ostatní plocha, zapsaný na LV č. 443, katastrální území Zlobice, obec Zlobice (Katastrální úřad pro Zlínský kraj, pracoviště Kroměříž)",
+     "navrhovana_cena": "15000 CZK",
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "JUDr. Lukáš Zrůst, Ph.D., LL.M., MBA, BA(Hons), ohlášený společník KONREO, v.o.s., IČO 047 06 498, se sídlem Dobrovského 1310/64, Královo Pole, 612 00 Brno",
+    "email": null,
+    "telefon": null,
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas s prodejem spoluvlastnického podílu 1/8 na pozemku parc. č. 478/2 v k.ú. Zlobice mimo dražbu formou přímého prodeje zájemci s nejvyšší nabídkou za minimální cenu 15 000 Kč.",
+   "soupis": null,
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-29",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71893856",
+     "kategorie": "navrh"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71893856",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=D845774849103D67E05333F21FAC1BAF&actSheet=B&pageB=all",
+   "or_url": null,
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-29"
+  },
   {
    "doc_id": "71886323",
    "spisova_znacka": "KSBR 30 INS 15667/2025",
@@ -133,6 +284,13 @@
     },
     {
      "kod": "I_332",
+     "datum": "2026-12-29",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71894898",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_332",
      "datum": "2025-07-15",
      "popis": "Zpráva IS o stavu řízení",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=62511163",
@@ -143,13 +301,6 @@
      "datum": "2024-12-23",
      "popis": "Zpráva IS o stavu řízení",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=60413849",
-     "kategorie": "zprava"
-    },
-    {
-     "kod": "I_332",
-     "datum": "2024-09-10",
-     "popis": "Zpráva IS o stavu řízení",
-     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=59401228",
      "kategorie": "zprava"
     }
    ],
