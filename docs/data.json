@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T12:36:26+00:00",
+ "generated_at": "2026-12-30T11:55:20+00:00",
  "window": {
   "from": "2026-07-22",
   "to": "2026-12-29"
@@ -9,7 +9,7 @@
   "vysoka": 126,
   "stredni": 168,
   "nizka": 113,
-  "new_7d": 6,
+  "new_7d": 4,
   "cases": 352
  },
  "opportunities": [
@@ -102,7 +102,7 @@
     },
     {
      "kod": "I_334",
-     "datum": "2022-08-26",
+     "datum": "2022-05-25",
      "popis": "Soupis majetkové podstaty",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=52030715",
      "kategorie": "soupis"
