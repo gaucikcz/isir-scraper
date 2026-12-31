@@ -1,18 +1,105 @@
 {
- "generated_at": "2026-12-30T11:55:20+00:00",
+ "generated_at": "2026-12-31T12:22:27+00:00",
  "window": {
   "from": "2026-07-22",
-  "to": "2026-12-29"
+  "to": "2026-12-30"
  },
  "stats": {
-  "total": 407,
+  "total": 408,
   "vysoka": 126,
-  "stredni": 168,
+  "stredni": 169,
   "nizka": 113,
-  "new_7d": 4,
-  "cases": 352
+  "new_7d": 5,
+  "cases": 353
  },
  "opportunities": [
+  {
+   "doc_id": "71907969",
+   "spisova_znacka": "MSPH 79 INS 4834/2025",
+   "soud": "Městského soudu v Praze",
+   "dluznik_jmeno": "Noël Restaurant Group s.r.o.",
+   "ico": "21343870",
+   "sidlo": "Praha 1, Revoluční 1082/8, PSČ 110 00",
+   "stav_rizeni": "Prohlášený konkurs",
+   "datum_podani": "2026-12-30",
+   "priorita": "stredni",
+   "assets": [
+    {
+     "typ": "movity",
+     "popis": "Hardwarové vybavení SEPTIM",
+     "navrhovana_cena": null,
+     "kupujici": null
+    },
+    {
+     "typ": "movity",
+     "popis": "Klarstein Vinamour 7D Wine Cooler 2 Zones – lednice na víno",
+     "navrhovana_cena": null,
+     "kupujici": null
+    }
+   ],
+   "spravce": {
+    "jmeno": "Mgr. Ing. Vladimír Doležel, Ph.D.",
+    "email": "ins@akdolezel.cz",
+    "telefon": null,
+    "datova_schranka": null
+   },
+   "shrnuti": "Insolvenční správce žádá soud o souhlas se zpeněžením dvou movitých věcí (hardwarové vybavení SEPTIM a vinotéka Klarstein Vinamour 7D) mimo dražbu formou veřejné nezávazné licitace přes server www.elicita.cz s anonymními nabídkami, prodej nejvyšší nabídce.",
+   "soupis": {
+    "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=68679474",
+    "datum": "2026-05-19",
+    "popis": "Soupis majetkové podstaty - doplnění"
+   },
+   "dokumenty": [
+    {
+     "kod": "I_347",
+     "datum": "2026-12-30",
+     "popis": "Návrh na vydání souhlasu se zpeněžením MP mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71907969",
+     "kategorie": "navrh"
+    },
+    {
+     "kod": "I_454",
+     "datum": "2026-05-19",
+     "popis": "Soupis majetkové podstaty - doplnění",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=68679474",
+     "kategorie": "soupis"
+    },
+    {
+     "kod": "I_334",
+     "datum": "2025-07-09",
+     "popis": "Soupis majetkové podstaty",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=62459841",
+     "kategorie": "soupis"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2026-12-30",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71907804",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2026-09-24",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70941204",
+     "kategorie": "zprava"
+    },
+    {
+     "kod": "I_332",
+     "datum": "2026-04-15",
+     "popis": "Zpráva IS o stavu řízení",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=67317378",
+     "kategorie": "zprava"
+    }
+   ],
+   "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71907969",
+   "detail_url": "https://isir.justice.cz/isir/ueu/evidence_upadcu_detail.do?id=2F21EAEC6CCF1F8EE06333F21FAC7924&actSheet=B&pageB=all",
+   "or_url": "https://or.justice.cz/ias/ui/rejstrik-$firma?nazev=&ico=21343870&jenPlatne=PLATNE&polozek=50&typHledani=STARTS_WITH",
+   "text_source": "pdftotext",
+   "classified_by": "llm",
+   "first_seen": "2026-12-31"
+  },
   {
    "doc_id": "71892080",
    "spisova_znacka": "KSBR 47 INS 23456/2025",
@@ -102,7 +189,7 @@
     },
     {
      "kod": "I_334",
-     "datum": "2022-05-25",
+     "datum": "2022-08-26",
      "popis": "Soupis majetkové podstaty",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=52030715",
      "kategorie": "soupis"
@@ -14514,7 +14601,11 @@
     "datova_schranka": null
    },
    "shrnuti": "Insolvenční správkyně žádá soud (v postavení věřitelského orgánu) o souhlas se zpeněžením motocyklu Suzuki Burgman z majetkové podstaty dlužníka Roberta Lazeckého mimo dražbu za cenu nejméně 10 000 Kč.",
-   "soupis": null,
+   "soupis": {
+    "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71875178",
+    "datum": "2026-12-23",
+    "popis": "Soupis majetkové podstaty"
+   },
    "dokumenty": [
     {
      "kod": "I_347",
@@ -14531,11 +14622,25 @@
      "kategorie": "navrh"
     },
     {
+     "kod": "I_334",
+     "datum": "2026-12-23",
+     "popis": "Soupis majetkové podstaty",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71875178",
+     "kategorie": "soupis"
+    },
+    {
      "kod": "I_829",
      "datum": "2025-07-17",
      "popis": "Výpis z katastru nemovitostí",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=62550176",
      "kategorie": "katastr"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2026-11-12",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71462536",
+     "kategorie": "prodej"
     }
    ],
    "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71033220",
@@ -18997,7 +19102,11 @@
     "datova_schranka": null
    },
    "shrnuti": "Insolvenční správce podal návrh na zpeněžení majetkové podstaty mimo dražbu (dlužník: Robert Lazecký). Konkrétní položky majetku se z textu nepodařilo automaticky rozpoznat. Klasifikováno heuristicky – nutná ruční kontrola dokumentu.",
-   "soupis": null,
+   "soupis": {
+    "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71875178",
+    "datum": "2026-12-23",
+    "popis": "Soupis majetkové podstaty"
+   },
    "dokumenty": [
     {
      "kod": "I_347",
@@ -19014,11 +19123,25 @@
      "kategorie": "navrh"
     },
     {
+     "kod": "I_334",
+     "datum": "2026-12-23",
+     "popis": "Soupis majetkové podstaty",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71875178",
+     "kategorie": "soupis"
+    },
+    {
      "kod": "I_829",
      "datum": "2025-07-17",
      "popis": "Výpis z katastru nemovitostí",
      "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=62550176",
      "kategorie": "katastr"
+    },
+    {
+     "kod": "I_535",
+     "datum": "2026-11-12",
+     "popis": "Usnesení o prodeji mimo dražbu",
+     "url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=71462536",
+     "kategorie": "prodej"
     }
    ],
    "doc_url": "https://isir.justice.cz/isir/doc/dokument.PDF?id=70735412",
